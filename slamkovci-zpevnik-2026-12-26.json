@@ -1,0 +1,661 @@
+{
+  "activeProfile": "Jakub",
+  "mode": "view",
+  "showColors": true,
+  "showChords": true,
+  "dark": true,
+  "shared": {
+    "transpose": 0,
+    "fontSize": 15
+  },
+  "profiles": {
+    "Jakub": {
+      "transpose": 2,
+      "fontSize": 15,
+      "highlights": {},
+      "notes": {}
+    },
+    "Stanko": {
+      "transpose": 0,
+      "fontSize": 15,
+      "highlights": {},
+      "notes": {}
+    },
+    "David": {
+      "transpose": 0,
+      "fontSize": 15,
+      "highlights": {},
+      "notes": {}
+    },
+    "Zuzka": {
+      "transpose": 0,
+      "fontSize": 15,
+      "highlights": {},
+      "notes": {}
+    },
+    "Majka": {
+      "transpose": 0,
+      "fontSize": 15,
+      "highlights": {},
+      "notes": {}
+    }
+  },
+  "playlist": {
+    "name": "Večerní playlist",
+    "songIds": []
+  },
+  "songs": [
+    {
+      "id": "song-1",
+      "num": 1,
+      "artist": "Nedvědi",
+      "title": "Plakát",
+      "category": "Hlavní seznam",
+      "duplicate": false,
+      "content": "Plakát\nNedvědi\n\n             Emi\n1. Až tam k vám, kde spíš, kde po nocích stýská se ti snad,\n      Ami                   Hmi                    Emi\n   v paneláku pod plakátem srdce moje slyšet musí být,\n\n   hlavu dám si pod polštář a v tichu noci zapomenu,\n     Ami                    Hmi                  Emi\n   kde jsem včera s tebou stál a tolik tě chtěl mít.\n\n\n         A         Ami                Emi\nR: Kde brát, kde brát sílu pro další rána,\n        A        Ami                 Hmi            Emi\n   mám rád, mám rád, lásku pokryly stíny, je polekaná.\n\n\n\n2. Neklid můj a tvůj a první pusa naposledy,\n   panelák, kde zhasíná se, když hlasatel řekne \"dobrou noc\",\n   pak tam u vás, kde spíš, kde na sídlišti všem se stejská,\n   volat budeš jméno mý na vyvěšenej tichej telefon.\nR:\nR:\n"
+    },
+    {
+      "id": "song-2",
+      "num": 2,
+      "artist": "Nedvědi",
+      "title": "Na kameni kámen",
+      "category": "Hlavní seznam",
+      "duplicate": false,
+      "content": "Na kameni kámen\nBrontosauři\n\nDoprovod kápo 5. pražec (G Emi D G)    \n  C\n1. Jako suchej, starej strom,\n        Fmaj7                      C\n   jako všeničící hrom, jak v poli tráva.\n        C                         Fmaj7\n   Připadá mi ten náš svět, plnej řečí,\n         Ami      G      C\n   a čím víc, tím líp se máš\n\n         F\nR: Budem o něco se rvát,\n         Ami       G              C\n   až tu nezůstane stát na kameni kámen.\n            Fmaj7\n   A jestli není žádnej Bůh,\n           Ami          G                  C\n   tak nás vezme země - vzduch, no a potom amen\n\n        C\n2. A to všechno proto jen,\n          Fmaj7                      C\n   že pár pánů chce mít den, bohatší králů.            \n                C                 \n   Přes všechna slova, co z nich jdou,\n          Fmaj7       Ami       G      C\n   hrabou pro kuličku svou, jen pro tu svou\n\n         F\nR: Budem o něco se rvát...\n\n   C\n3. Možná jen se mi to zdá,\n        Fmaj7      Ami     G            C\n   a po těžký noci přijde, přijde hezký ráno.\n   C\n   Jaký bude, nevím sám,\n        Fmaj7            Ami     G     C\n   taky jsem si zvyk' na všechno kolem nás.\n\n         F\nR: Budem o něco se rvát...\n\n    C   Fmaj7    C\n    Naj naj naj naj naj"
+    },
+    {
+      "id": "song-3",
+      "num": 3,
+      "artist": "Nedvědi",
+      "title": "Valčíček",
+      "category": "Hlavní seznam",
+      "duplicate": false,
+      "content": "Valčíček\nNedvědi\n\n          A                       E7\nR: Tuhle písničku chtěl bych ti, lásko, dát,\n                           A\n   ať ti každej den připomíná\n                         A7        D        A\n   [: toho, kdo je tvůj, čí ty jsi a kdo má rád,\n                       E7     A\n      ať ti každej den připomíná :]\n\n1. Kluka jako ty hledám už spoustu let,\n   takový trošku trhlý mý já.\n   Dej mi ruku, pojď, půjdeme šlapat náš svět,\n   i když obrovskou práci to dá.\n\nR:\n\n2. Fakt mi nevadí, že nos jak bambulku máš,\n   ani já nejsem žádný ideál,\n   hlavně co uvnitř nosíš a co ukrýváš,\n   to je pouto, co vede nás dál.\n\nR:"
+    },
+    {
+      "id": "song-4",
+      "num": 4,
+      "artist": "Nedvědi",
+      "title": "Kamarád",
+      "category": "Hlavní seznam",
+      "duplicate": false,
+      "content": "Kamarád\nNedvědi\n\n\n         D            Dsus4          D           Dsus4\n1. Měsíc cestou svojí nad řekou když hvězdy provází,\n          D            Dsus4       D\n   každej kamarád si s kytarou svý tóny nachází,\n            G          D\n   láj-lalá-laj, lá-la-laj\n         A7                                           D    \n   jdeme spolu cestou dál, aby oheň věčný kamarádství plál.\n\n   Dsus4, D, Dsus4\n\n\n              D                    G         A\nRef: /: Lá-lá-lálá-lála-laj, La-lá-lálá-lála-laj\n              Hmi        A          D     Dsus4, D, Dsus4\n        Lá-la-laj, lá-la-laj, lá-la-laj:/\n\n\n           D           Dsus4        D        Dsus4             \n2. Kdesi v dálce život probouzí se, jinej umírá,\n         D              Dsus4        D      Dsus4\n   ještě dneska patnáct let Ti bije, zejtra šedesát,\n            G          D\n   láj-lalá-laj, lá-la-laj\n          A7                                            D\n   každou vteřinu se usmívej a v duši pláč a smutek ukrývej.\n\n   Dsus4, D, Dsus4  \n\n\n              D                    G         A\nRef: /: Lá-lá-lálá-lála-laj, La-lá-lálá-lála-laj\n              Hmi        A          D     Dsus4, D, Dsus4\n        Lá-la-laj, lá-la-laj, lá-la-laj:/\n\n\n           D          Dsus4       D         Dsus4        \n3. A když vlasy tvoje šediví, tvá píseň utichá,\n           D               Dsus4        D   \n   můžeš s klidem říct svý poctivý jen \"ahoj\" do ticha,\n            G          D\n   láj-lalá-laj, lá-la-laj\n           A7                                                D\n   přijdou tuláci ti sbohem dát pak šeptem řeknou byl to kamarád.\n\n   Dsus4, D, Dsus4  \n\n                     \n              D                    G         A\nRef: /: Lá-lá-lálá-lála-laj, La-lá-lálá-lála-laj\n              Hmi        A          D    \n        Lá-la-laj, lá-la-laj, lá-la-laj:/ "
+    },
+    {
+      "id": "song-5",
+      "num": 5,
+      "artist": "Nedvědi",
+      "title": "Ptáčata",
+      "category": "Hlavní seznam",
+      "duplicate": false,
+      "content": "Ptáčata\nBrontosauři\n\n   G\n1. Na kolejích stála a za uchem květ,\n   vlasy trávou zavázaný,\n   C                    G\n   s kytarou na zádech, strun už jen pět,\n   D7              G\n   hezký oči uplakaný.\n\n   G\n2. Opuštěnejch ptáčat plnej je svět,\n   hnízda hledaj', neví, co dál,\n   C                       G\n   vyšlápli jsme ránem a v neděli zpět,\n   D7                     G\n   za tejden jsem u trati stál.\n\n   C                   G\nR: Víš, holky těžší to maj,\n   Ami C               G\n   víš, holky těžší to maj'.\n\n   G   \n3. Říkal jsem jí \"štístko zatoulaný\",\n   vždycky smála se a začala hrát\n   C                       G\n   o potocích v trávě a o znamení,\n   D7                   G\n   co lidi uměj' ze zloby dát.\n\n   C                   G\nR: Víš, holky těžší to maj,\n   Ami C               G\n   víš, holky těžší to maj'.\n\n   G\n4. Na kolejích stála a za uchem květ,\n   vlasy trávou zavázaný,\n   C                    G\n   s kytarou na zádech, strun už jen pět,\n   D7              G\n   hezký oči uplakaný."
+    },
+    {
+      "id": "song-6",
+      "num": 6,
+      "artist": "Nedvědi",
+      "title": "Stánky",
+      "category": "Hlavní seznam",
+      "duplicate": false,
+      "content": "Stánky\nNedvědi\n\nD, G, D, Gm, D\núúúúúúúúúúúúúú...\n\n            G\n1. U stánků na levnou krásu,\n   D          Gm\n   postávaj a smějou se času,\n     D             A                  D\n   s cigaretou a s holkou co nemá kam jít.\n\n   \n                   G                             \n2. Skleniček pár a pár tahů z trávy,\n   D             Gm\n   uteče den jak večerní zprávy,\n   D            A                   D      D7\n   neuměj žít a bouřej se a neposlouchaj.\n\n   \n         G                  A \nRef: Jen zahlídli svět, maj na duši vrásky,\n         D        G \n     tak málo je, málo je lásky,\n     D              A                     D\n     ztracená víra, hrozny z vinic neposbírá.\n\n   \n   D        G\n3. U stánků na levnou krásu,\n   D          Gm\n   postávaj a ze slov a hlasů,\n   D             A                     D    D7\n   poznávám, jak málo jsme jim stačili dát.\n  \n \n         G                  A\nRef: Jen zahlídli svět, maj na duši vrásky,\n2x       D        G\n     tak málo je, málo je lásky,\n     D              A                     D\n     ztracená víra, hrozny z vinic neposbírá."
+    },
+    {
+      "id": "song-7",
+      "num": 7,
+      "artist": "Nedvědi",
+      "title": "Frankie dlouhán",
+      "category": "Hlavní seznam",
+      "duplicate": false,
+      "content": "Franky Dlouhán\nNedvědi\n\n            C              F           C\n1. Kolik je smutného, když mraky černé jdou,\n                 G   F            C\n   lidem nad hlavou, smutnou dálavou.\n   C                       F             C\n   Já slyšel příběh, který velkou pravdu měl,\n               G   F          C\n   za čas odletěl, každý zapomněl.\n\n\n               G\nRef: Měl kapsu prázdnou Frankie Dlouhán,\n                F             C\n     po Státech toulal se jen sám,\n              F            C             G   G7\n     a že byl veselej, tak každej měl ho rád.\n              F                      C         Ami\n     Tam ruce k dílu mlčky přiloží a zase jede dál,\n       F                 G\n     a každej, kdo s ním chvilku byl,\n         F      G      C      \n     tak dlouho se pak smál.\n\n\n                C                 F            C\n2. Tam, kde byl pláč, tam Frankie hezkou píseň měl,\n              G    F                C\n   slzy neměl rád, chtěl se jenom smát.\n   C                      F        C\n   A když pak večer ranče tiše usínaj,\n                    G    F             C\n   Frankův zpěv jde dál, nocí s písní dál.\n\n\n               G\nRef: Měl kapsu prázdnou Frankie Dlouhán...\n\n\n             C              F              C\n3. Tak Frankieho vám jednou našli, přestal žít,\n              G    F            C\n   jeho srdce spí, tiše, smutně spí.\n              C            F             C\n   Bůhví jak, za co, tenhle smíšek konec měl,\n               G    F          C\n   farář píseň pěl, umíráček zněl.\n\n\n               G\nRef: Měl kapsu prázdnou Frankie Dlouhán..."
+    },
+    {
+      "id": "song-8",
+      "num": 8,
+      "artist": "Nedvědi",
+      "title": "Tramp",
+      "category": "Hlavní seznam",
+      "duplicate": false,
+      "content": "Tramp\nNedvědi\n\n    Dmi\n1. Šedivým ránem nad řekou\n                           Gmi   Dmi\n   ve skalách šlapou, otevřenej den,\n   zelenej mundůr prastarej,\n                         Gmi    Dmi\n   usárna, ešus, šlapou šedým dnem,\n    Gmi\n   mlčky se záda kymácí\n    Dmi\n   cestou, co nikdy neztrácí\n           B      A            Dmi\n   kouzlo dálek a kamarádskej slov.\n\n2. Kolik máš tříd a co jsi byl,\n   nehraje roli, mundůr všechno skryl,\n   ukaž co umíš a jakej jseš,\n   zabal si věci, pojď s námi, když chceš,\n   hlavně si pamatuj, že vždycky fér,\n   náš grunt je \"dávej, potom ber\",\n   uvidíš, jakej je cíl a jakej směr.\n    D\nR: Můžeš si myslet, že jsme blázni,\n                       G      D\n   kteří si hrají na naivní svět,\n   Hmi\n   asi máš pravdu, pokud blázen\n    A                          Dmi\n   je láska lidí prostá jako květ.\n\n3. S večerem' složej hlavu svou\n   tam, kde pár kroků čas zastavil,\n   pár konzerv ohřát, všechno všem,\n   a pak tě někdo půlkou deky skryl,\n   Kytary tón když zazní tmou,\n   z borovic nebe nad hlavou,\n   to je to co znamená slovo \"tramp\".\nR:"
+    },
+    {
+      "id": "song-9",
+      "num": 9,
+      "artist": "Nedvědi",
+      "title": "Jižní kříž",
+      "category": "Hlavní seznam",
+      "duplicate": false,
+      "content": "Jižní kříž\nNedvědi\n\nPředehra\n   D Hmi A Emi D Hmi A.         \n\n   D\n1. Spí Jižní kříž,\n        Hmi                          A\n   jak říkali jsme hvězdám kdysi v mládí,\n       Emi\n   to na studený zemi\n         D           Hmi        A\n   ještě uměli jsme milovat a spát.\n\n2. Dál, však to víš,\n   světem protloukal ses, jak ten život pádí,\n   dneska písničky třeba vod Červánku\n   dojmou tě, jak vrátil bys' to rád.\n\n         Emi                      D\nR: Zase toulal by ses Foglarovým rájem\n       Hmi          A\n   a stavěl Bobří hráz,\n               Emi\n   se smečkou vlků čekal na jaro,\n         D             Hmi            A    A7\n   jak stejská se, až po zádech jde mráz.\n\n3. Spí Jižní kříž,\n   vidí všechna místa, kde jsi někdy byl,\n   to když, naplněnej smutkem,\n   jsi plakal, plakal nebo snil.\n\nR:\n\nD Hmi D"
+    },
+    {
+      "id": "song-10",
+      "num": 10,
+      "artist": "Nedvědi",
+      "title": "Tulácký ráno",
+      "category": "Hlavní seznam",
+      "duplicate": false,
+      "content": "Tulácký ráno\nNedvědi\n\n   Dmi                        Ami                     Dmi\n1. Posvátný je mi každý ráno, když ze sna budí šumící les\n   Dmi\n   a když se zvedám s písničkou známou\n   Ami                          Dmi\n   a přezky chřestí o skalnatou mez.\n\n   Dmi                            B               C         F \nR: Tulácký ráno na kemp se snáší, za chvíli půjdem toulat se dál,\n   Dmi                            B              Am        Dmi\n   a vodou z říčky oheň se zháší, tak zase půjdem toulat se dál.\n\n   Dmi                          Ami                           Dmi\n2. Posvátný je můj každý večer, když oči k ohni vždy vrací se zpět\n   Dmi\n   tam mnohý z pánů měl by se kouknout\n   Ami                          Dmi\n   a hned by věděl, jakej chcem svět.\n\n   Dmi                            B               C         F \nR: Tulácký ráno na kemp se snáší, za chvíli půjdem toulat se dál,\n   Dmi                            B              Am        Dmi\n   a vodou z říčky oheň se zháší, tak zase půjdem toulat se dál.\n\n   Dmi                         Ami                           Dmi\n3. Posvátný je mi každý slovo, když lesní moudrost a přírodu zná,\n   Dmi\n   bobříků sílu a odvahu touhy,\n   Ami                                 Dmi\n   kolik v tom pravdy, však kdo nám ji dá?\n\n   Dmi                            B               C         F \nR: Tulácký ráno na kemp se snáší, za chvíli půjdem toulat se dál,\n   Dmi                            B              Am        Dmi\n   a vodou z říčky oheň se zháší, tak zase půjdem toulat se dál.\n"
+    },
+    {
+      "id": "song-11",
+      "num": 11,
+      "artist": "Nedvědi",
+      "title": "Šňůrky",
+      "category": "Hlavní seznam",
+      "duplicate": false,
+      "content": "Šňůrky\nNedvědi\n\n          Hmi                        E\n1. Pod strání v skále schovaný, přečkávaj' právě první déšť,\n    A                            D  F#\n   brnkaj' si pár písniček, co znaj',\n       Hmi                         E\n   nad ohněm visí na šňůrkách pár věcí, na něž déšť si sáh',\n    A                    D F#\n   ruce hřeje jahodovej čaj.\n        Hmi\nR: \"Tak ahoj!\" zazní z dálky, to zahlédli je kluci,\n            E                          D            F#\n   co jsou vedle v ňáký stodole, taky zastavil je hrom,\n        Hmi\n   \"tak ahoj!\" - pozdrav bez obálky, večer budou asi sedět spolu,\n     E                  A                 Hmi\n   když už se tak sešli a jsou správně v tom.\n\n2. Potok se trochu rozpíná, zaplavil už dost nízkej břeh,\n   kamarádi, jde se trochu výš,\n   když voda oheň zhasíná a úeska je na zádech,\n   vystupujou k nebi trochu blíž.\nR:\n"
+    },
+    {
+      "id": "song-12",
+      "num": 12,
+      "artist": "Nedvědi",
+      "title": "Kamínek",
+      "category": "Hlavní seznam",
+      "duplicate": false,
+      "content": "Kamínky\nJan Nedvěd\n\n     D       G      D          A7\n1. Bláznivý rána a bez hříchů noc\n      D           G       A7\n   a den, co se zdá jako sen,\n      D                G       D\n   a pořád se zpívá a vypráví jen\n                 A7        D\n   a přezdívky zní místo jmen.\n\n\n2. A ohýnky k ránu a k obědu zas\n   a věčně se jí, co kdo vzal,\n   pak uklidit trávu a sbalit a jít,\n   kouknout se o kousek dál. \n\nG D A7 D\n\n\n3. Bláznivý rána a bez hříchů noc\n   a říčky a útesy skal\n   a na stráni chajda a pod chajdou břeh,\n   kde kamínek z vody sis vzal.\n"
+    },
+    {
+      "id": "song-13",
+      "num": 13,
+      "artist": "Nedvědi",
+      "title": "Občanka",
+      "category": "Hlavní seznam",
+      "duplicate": false,
+      "content": "\n    Ami             Dmi\n1. Do kapsy občanku a k tomu korun pár,\n   Ami                 Dmi\n   uprostřed přírody přijímat ticha dar,\n    E7                                       Ami\n   to všechno přes škleby lidí, co nechápou nic.\n\n2. Nechápou, že chcem jen, jenom v klidu žít,\n   svět je nám těsnej, když musíme jít\n   a říkat někde něco, co svírá nám rty.\n\n\n   Ami          Dmi      E7\nR: Otřelý fráze a sliby do očí\n     Ami               Dmi     E7\n   známe už, známe, vždycky se otočí\n    F              G                        Ami\n   jen proti nám, vyrost' z nich tuláckej kříž.\n\n\n\n3. Nervózní města, hádky a štvanice,\n   děla a zmatky, naftový pranice,\n   to pro nás máte, tak pěkně děkujem, ne!\n\n4.=1.\nR:\nR:\n"
+    },
+    {
+      "id": "song-14",
+      "num": 14,
+      "artist": "Nedvědi",
+      "title": "Slunovrat",
+      "category": "Hlavní seznam",
+      "duplicate": false,
+      "content": "Slunovrat\nNedvědi\n\n   Ami           Ami/C        H7  Emi     Ami\n1. Stíny nad obzorem pomalu jdou, noc se snáší,\n   Ami           Ami/C           Ami        Emi\n   paseky osvítí zář z borovejch klád zapálenejch.\n   Ami            C    G                    Dmi\nR: Sešli se zapomenout a zvednout hlavu, to stačí,\n   Ami                     Emi               Ami\n   jen trochu popadnout dech, než půjdou zas dál.\n\n2. Ohnutý lžíce a nůž, dům z igelitu, lístek zpátky,\n   boudy na zastávkách, kde potkáváš lidi, co potkat jsi chtěl.\n\nR:\n\n3. Stíny nad obzorem pomalu jdou, právě svítá,\n   šlápoty, ohniště, klid, smutnej je kemp opuštěnej.\n\nR:"
+    },
+    {
+      "id": "song-15",
+      "num": 15,
+      "artist": "Nedvědi",
+      "title": "Toulám se",
+      "category": "Hlavní seznam",
+      "duplicate": false,
+      "content": "Toulám se\nBrontosauři\nCC#DEsEFF#GAsABH\nG  B  A     G  F  F#\n    G                       F          C           G\n1. Toulám se klínem skal s tou rukou tvou a s kytarou,\n                             F     C       G\n   píseň, co jsem ti hrál, zní údolím ozvěnou.\n\n         D7                     G\nR: Ty chvíle mám rád, když jde den, den už spát,\n     D7               G\n   stín tuláků, ohňů dým,\n           D7                        E7      C\n   pláč stromů na stráních, tiše vítr ohýbá,\n         G         D7         G     D7  G  D7  G\n   jako nás rychlá doba bláznivá.   Ú...\n\n    G                       F          C           G\n2. Mávám ti, lásko má, zbývá už jen, jen pár chvil,\n                             F     C       G\n   na kámen teď napíšem pár řádek kdo, kdo tu byl.\n\nR:\nKonec G D7 G"
+    },
+    {
+      "id": "song-16",
+      "num": 16,
+      "artist": "Nedvědi",
+      "title": "Generační",
+      "category": "Hlavní seznam",
+      "duplicate": false,
+      "content": "Generační\nNedvědi\n\n         Ami\n1. Šel průzračnou nocí a táhl z něj rum,\n   tak pět křížků moudrosti měl,\n    G                 Ami\n   někde se rozdat chtěl,\n   když opustil ves a poslední dům,\n   tak oheň v dálce uviděl,\n   G                Ami\n   a tam se rozdat šel.\n          C       G      C          G\nR: Jste proradná banda bláznivejch lidí,\n    E7              Ami\n   na který my se dřem,\n     C        G      C         G\n   člověk se za vás červená, stydí\n   E7               Ami\n   a diví, co nosí den.\n\n2. Tam uprostřed trampů byl i jeho kluk\n   a ten se pomalu zved':\n   táto, prosím tě, mlč,\n   když dostal facku, tak neřek' ani muk,\n   jen olíz' rozbitej ret:\n   táto, prosím tě, mlč.\nR: Kdo z nás je proradná banda bláznivejch lidí\n   a kdo se na nás dře,\n   kdopak se za nás červená, stydí\n   a diví, co nosí den?\n         Ami\n\n3. Šel průzračnou nocí a táhl z něj rum,\n        E7                   Ami\n   tak pět křížků moudrosti měl ..."
+    },
+    {
+      "id": "song-17",
+      "num": 17,
+      "artist": "Nedvědi",
+      "title": "Hejna včel",
+      "category": "Hlavní seznam",
+      "duplicate": false,
+      "content": "Hejna včel\nNedvědi\n\n   Ami             Am7\n1. Nějak umírá nám láska,\n            Fmaj7          Esus4\n   my jako hejna divejch včel\n         Ami   Am7  Fmaj7  Esus4\n   jdeme dál.\n\n\n\n   Ami                     Am7 \n2. Každej vztah je vlastně sázka\n           Fmaj7      Esus4\n   a každý ráno  může zmizet,\n            Ami    Ami7  Fmaj7  Esus4\n   my jdeme dál.\n----------------------------------------------\n   Ami                   Ami7\nR: Řekněte, kdopak za to může,\n                Fmaj7      Esus4\n   kdo z nás má právo něco brát,\n   Ami                  Ami7\n   kdo učil lidi zlobu dýchat,\n             Fmaj7       Esus4\n   kdo na vojáky chce si hrát.\n\n\n\n   Ami                   Ami7\n3. Už zase bohatejch je spousta,\n             Fmaj7        Esus4\n   a čím víc peněz, lásky míň,\n            Ami   Ami7  Fmaj7  Esus4\n   my jdeme dál.\n\n\n\n\n   Ami                   Ami7\n4. A tak nám zbývá jenom doufat,\n         Fmaj7        Esus4\n   že už zítra, zítra snad\n           Ami   Ami7  Fmaj7  Esus4\n   budeme dál.\n\nR:\n\n   Ami               Ami7\n5. Už zase umírá nám láska,\n           Fmaj7         Esus4\n   my jako hejna divejch včel\n         Ami    \n   jdeme dál..."
+    },
+    {
+      "id": "song-18",
+      "num": 18,
+      "artist": "Nedvědi",
+      "title": "Podvod",
+      "category": "Hlavní seznam",
+      "duplicate": false,
+      "content": "Podvod\nNedvědi\n\n   Emi                                   Ami\n1. Na dlani jednu z tvých řas, do tmy se koukám,\n   D                                 G\n   hraju si písničky tvý, co jsem ti psal,\n            Ami                Ami/C            Emi\n   je skoro půlnoc a z kostela zvon mi noc připomíná,\n            Ami                        H7\n   půjdu se mejt a pozhasínám, co bude dál?\n\n2. Pod polštář dopisů pár, co poslalas, dávám,\n   píšeš, že ráda mě máš a trápí tě stesk,\n   je skoro půlnoc a z kostela zvon mi noc připomíná,\n   půjdu se mejt a pozhasínám, co bude dál?\n\n                 Ami\nR: Chtěl jsem to ráno, kdy naposled snídal jsem s tebou,\n      Emi\n   ti říct, že už ti nezavolám,\n                     Ami                 D\n   pro jednu pitomou holku, pro pár nocí touhy\n               G                      H7\n   podved jsem všechno, o čem doma si sníš,\n                Emi Emi  Ami\n   teď je mi to líto.\n\n   \n3. Kolikrát člověk může mít rád tak opravdu z lásky,\n   dvakrát či třikrát - to ne, i jednou je dost,\n   je skoro půlnoc a z kostela zvon mi noc připomíná,\n   půjdu se mejt a pozhasínám, co bude dál?\nR:\nR:"
+    },
+    {
+      "id": "song-19",
+      "num": 19,
+      "artist": "Nedvědi",
+      "title": "Skládanka",
+      "category": "Hlavní seznam",
+      "duplicate": false,
+      "content": "Skládanka\nNedvědi\n\n                  G              Ami                G\n1. Tak od dneška vím, jak zavíráš oči, když pusu ti dávám,\n                                 Ami                G\n   jak otáčíš hlavu, všechno už víš, to, co bych chtěl,\n                D\n   snad se mi zdáš, nebo nechápu nic,\n                   Emi                 C\n   snad jsem jen blázen, co chtěl bych víc,\n           G                Ami                   D\n   ty můj vánku, skládanko hezká z kouzelnejch chvil.\n\n           G         Ami           G\n2. Do závěsů nutí se den a my máme půlnoc,\n                              Ami              G\n   cítím tvůj dech a trochu se bráním hladit tě víc,\n              D\n   poprvé blízko, blízko tě mám\n                 Emi         C\n   a tvoje tvář je plná stop mých,\n        G                Ami                   D\n   začnu se bát, jestli to moje rád ti neublíží.\n\n          G               Ami                G\n3. A už se mi stýská, pitomej čas, už musíš jít, \n                            Ami              G\n   uklidím okurky, polštáře, naposledy pusu ti dám,\n          D\n   ruce si chvíli nebudu mýt,\n               Emi           C\n   pel z tvojí kůže nechci si vzít,\n     G                Ami           D \n   tak zase zítra, ty můj vánku milovaný.\n\n\n               G\n4.=1. + milovaná ..."
+    },
+    {
+      "id": "song-20",
+      "num": 20,
+      "artist": "Nedvědi",
+      "title": "Už se nemrač",
+      "category": "Hlavní seznam",
+      "duplicate": false,
+      "content": "Už se nemrač\nNedvědi\n\n          D\n1. Už se nemrač, holka, nad tím, že ti každej pátek odjíždím,\n          G                            D\n   vždyť já jsem ti to všechno předem řek',\n   nechceš vzít si hadry na sebe a šlapat někam za nebe,\n       G                          D\n   já musím, a ty neměj teď tu vztek.\n          Emi              A    D\nR: Ve skalách už můj vlak zahoukal,\n           Emi        A         D\n   no tak pusu, ahoj, a jde se dál,\n                                       D7\n   všechno hejbe se tu kolem, roste, kvete horem-dolem,\n          G                     D\n   jenom lidi nějak zapomínaj' být,\n                               D7\n   každý ráno život kolem zase o kus, zas je dál,\n          G                    D\n   jenom lidi nějak zapomněli žít.\n\n2. Víš, mě nebaví už žít tak, jak žijou ostatní,\n   hezky spořádaně, kdo co dal, si vzít,\n   víš, mě nebaví už poslouchat ty věčný řeči o ničem,\n   co by bývalo mohlo nebo může být.\nR:\n\n3. Víš, když umíš v trávě spát a celej den si jak dítě hrát,\n   to pak trochu jinak chápeš svět,\n   vůbec nechybí ti nic z toho, co ostatní honěj',\n   jejich přebohatej a tak chudej svět.\nR:"
+    },
+    {
+      "id": "song-21",
+      "num": 21,
+      "artist": "Nedvědi",
+      "title": "Jarní tání",
+      "category": "Hlavní seznam",
+      "duplicate": false,
+      "content": "Jarní tání\nNedvědi\n\nKapo 2\n\n   Ami            Dmi         C\n1. Když první tání cesty sněhu zkříží\n   F     Dmi     E      Ami\n   a nad ledem se voda objeví,\n          Ami    Dmi         C\n   voňavá zem se sněhem tiše plíží,\n   F         Dmi    E              Ami\n   tak nějak líp si balím, proč, bůhví.\n\n              F                 C\nR: Přišel čas slunce, zrození a tratí,\n               F                     C   E\n   na kterejch potkáš kluky ze všech stran,\n              Ami                    Dmi\n   [: Hubenej Joe, Čára, Ušoun se ti vrátí,\n             F     E            Ami\n      oživne kemp, jaro, vítej k nám. :]\n\n   Ami              Dmi           C\n2. Kdo ví, jak voní země, když se budí,\n   F        Dmi       E           Ami\n   pocit má vždy, jak zrodil by se sám,\n   Ami            Dmi          C\n   jaro je lék na řeči, co nás nudí,\n   F        Dmi       E           Ami\n   na lidi, co chtěj' zkazit život nám.\n\nR:\n   Ami               Dmi          C\n3. Zmrznout by měla, kéž by se to stalo,\n   F          Dmi   E            Ami\n   srdce těch pánů, co je jim vše fuk,\n   Ami                  Dmi         C\n   pak bych měl naději, že i příští jaro\n   F       Dmi  E          Ami\n   bude má země zdravá jako buk.\n \n            F     E            Ami\nR: + oživne kemp, jaro, vítej k nám..."
+    },
+    {
+      "id": "song-22",
+      "num": 22,
+      "artist": "Nedvědi",
+      "title": "Igelit",
+      "category": "Hlavní seznam",
+      "duplicate": false,
+      "content": "Igelit\nJan Nedvěd\n  \n   G                    D                       C      G\n1. Ukrytý v stínu lesa, igelit, to kdyby přišel k ránu déšť.\n                          D                        G\n  Pod hlavou boty, nůž, tátovou bundu šitou z maskáčů.\n                           D                      C  G\n  K ránu se mlhy zvednou a ptáci volaj: hele lidi svítá.\n                             D                 G\n  Pak větvičky si nalámou na oheň, aby uvařili čaj.\n\n\n                    Emi   D     G                C  G\n  Ref: A všichni se znaj, znaj, znaj a blázněj a zpívaj, \n               Emi  D    G          C        G    \n  a po cestách dál, dál, dál hledaj normální svět.\n\n\n   G                   D                     C    G\n2. Ukrytý v stínu lesa k večeru znavený nohy skládaj, \n                       D                  G\n   kytara zpívá o tom, hmmm jak dřív bylo líp, \n                            D                          C  G\n   ten, kdo neví nepochopí, nepromíjí čas nic, všechno vrátí, \n                                   D                     G\n   ta chvilka, co máš na život, ti uplyne jako od ohýnků dým.\n\n   \n            \n   Ref: \n\n\n   G                    D                       C            G\n3. Ukrytý v stínu lesa, igelit, to kdyby přišel k ránu déšť..."
+    },
+    {
+      "id": "song-23",
+      "num": 23,
+      "artist": "Nedvědi",
+      "title": "Kytka",
+      "category": "Hlavní seznam",
+      "duplicate": false,
+      "content": "Kytka\nNedvědi\n\n           G                 D\n1. Otvírám lásku na stránce \"rád\",\n                A                D\n   přišel jsem, milá má, něco Ti dát,\n                 G                 D\n   zeptat se, co děláš a jakej byl den,\n            A                 D\n   pohladit tvář, tu kytku si vem.\n\n\n                G                   D\nRef: Ty jsi tak jiná, tak jiná, kdo ví,\n               A              D\n     jestli má touha tě neporaní.\n                G                   D\n     Ty jsi tak jiná, pojď, ruku mi dej,\n                A                    D  \n     s Tebou je celej svět jak vyměněnej.\n\n\n             G                D \n2. Sedíme tu spolu a slova si jdou,\n              A                  D\n   propletený prsty ležej na kolenou, \n            G               D\n   oči jako čert a malinkej nos,\n               A                  D    \n   ze všech je nejhezčí, tiše, už dost.\n\n\n                G                   D\nRef: Ty jsi tak jiná, tak jiná, kdo ví,\n               A              D\n     jestli má touha tě neporaní.\n                G                   D\n     Ty jsi tak jiná, pojď, ruku mi dej,\n                A                    D  \n     s Tebou je celej svět jak vyměněnej.\n\n\n G, D, A, D   \n\n                G                   D\nRef: Ty jsi tak jiná, tak jiná, kdo ví,\n               A              D\n     jestli má touha tě neporaní.\n                G                   D\n     Ty jsi tak jiná, pojď, ruku mi dej,\n                A                    D  \n     s Tebou je celej svět jak vyměněnej.\n\n\n              G                 D\n3.    Otvírám lásku na stránce \"rád\",\n   Ty jsi tak jiná, tak jiná, kdo ví,\n                A                D\n   přišel jsem, milá má, něco Ti dát,\n      jestli má touha tě neporaní\n                 G                 D\n   zeptat se, co děláš a jakej byl den,\n      Ty jsi tak jiná, pojď, ruku mi dej,\n              A                 D\n     pohladit tvář, tu kytku si vem.\n   s Tebou je celej svět jak vyměněnej.\n\n\n                G                   D\nRef: Ty jsi tak jiná, tak jiná, kdo ví,\n2x             A              D\n     jestli má touha tě neporaní.\n                G                   D\n     Ty jsi tak jiná, pojď, ruku mi dej,\n                A                    D  \n     s Tebou je celej svět jak vyměněnej."
+    },
+    {
+      "id": "song-24",
+      "num": 24,
+      "artist": "Nedvědi",
+      "title": "Jarní tání",
+      "category": "Hlavní seznam",
+      "duplicate": true,
+      "content": "Jarní tání\nNedvědi\n\nKapo 2\n\n   Ami            Dmi         C\n1. Když první tání cesty sněhu zkříží\n   F     Dmi     E      Ami\n   a nad ledem se voda objeví,\n          Ami    Dmi         C\n   voňavá zem se sněhem tiše plíží,\n   F         Dmi    E              Ami\n   tak nějak líp si balím, proč, bůhví.\n\n              F                 C\nR: Přišel čas slunce, zrození a tratí,\n               F                     C   E\n   na kterejch potkáš kluky ze všech stran,\n              Ami                    Dmi\n   [: Hubenej Joe, Čára, Ušoun se ti vrátí,\n             F     E            Ami\n      oživne kemp, jaro, vítej k nám. :]\n\n   Ami              Dmi           C\n2. Kdo ví, jak voní země, když se budí,\n   F        Dmi       E           Ami\n   pocit má vždy, jak zrodil by se sám,\n   Ami            Dmi          C\n   jaro je lék na řeči, co nás nudí,\n   F        Dmi       E           Ami\n   na lidi, co chtěj' zkazit život nám.\n\nR:\n   Ami               Dmi          C\n3. Zmrznout by měla, kéž by se to stalo,\n   F          Dmi   E            Ami\n   srdce těch pánů, co je jim vše fuk,\n   Ami                  Dmi         C\n   pak bych měl naději, že i příští jaro\n   F       Dmi  E          Ami\n   bude má země zdravá jako buk.\n \n            F     E            Ami\nR: + oživne kemp, jaro, vítej k nám...\n"
+    },
+    {
+      "id": "song-25",
+      "num": 25,
+      "artist": "Nedvědi",
+      "title": "Čtyřlístek",
+      "category": "Hlavní seznam",
+      "duplicate": false,
+      "content": "Čtyřlístek\nNedvědi\n\n           D                       G\n1. Cestou na nádraží natrhal jsem kytek pár,\n                   D                    G\n   to tobě, lásko, asi by tam u kolejí zvadly,\n                        D\n   až by přišel další vlak,\n      G           D\n   a pak jsem v trávě hledal čtyřlístek,\n       G\n   to tobě, lásko, pro štěstí, víš,\n    D                         G\n   co je dneska dobře mi, co zítra bude, nevím,\n                   D\n   no, jsem jen chlap,\n        G                          D\n   ale mám rád, mám rád, tebe mám rád.\n\n2. Cestou na nádraží zpíval jsem si písničky,\n   ty tvoje, lásko, o Moravě a o tuláckým ránu,\n   když se v trávě probouzí,\n   a pak jsem do studánky u tunelu hodil peníz,\n   víš, to se často stává,\n   že se potom na ta místa lidé spolu navrací,\n   [: protože mám rád, mám rád, tebe mám rád. :]"
+    },
+    {
+      "id": "song-26",
+      "num": 26,
+      "artist": "Nedvědi",
+      "title": "Dobrej den",
+      "category": "Hlavní seznam",
+      "duplicate": false,
+      "content": "Dobrej den\nNedvědi\nCC#DEsEFF#GAsABH\n   Dmi     Dmi7       Dmi6 Gmi Dmi     Ami           Dmi\n1. Ubývá dnů a noci dlouhý, a léto už dávno nechce hřát,\n                Dmi7             Dmi6 Gmi  Dmi    Ami         Dmi\n   na cestách klid se s tichem snoubí, co víc si tulák může přát?\n           Gmi                     Dmi\nR: Dobrej den, dobrej den, dobrou noc, dobrou noc,\n        E7        A7        Dmi\n   pár kamarádů dříví posbírá,\n           Gmi                     Dmi\n   dobrej den, dobrej den, dobrou noc, dobrou noc,\n          E7           A7         Dmi\n   ještě do spánku ti někdo zazpívá.\n\n2. Na čele ještě chladí tráva, zítra jak člověk zšediví,\n   počítáš kroky nočních pražců, dávno už dehtem nešpiní.\n            E7           A7         Dmi E7 A7 Dmi\nR: + ještě do spánku ti někdo zazpívá ..."
+    },
+    {
+      "id": "song-27",
+      "num": 27,
+      "artist": "Nedvědi",
+      "title": "Proužek",
+      "category": "Hlavní seznam",
+      "duplicate": false,
+      "content": "Proužek\nNedvědi\n\n        E         H7       A  E\n1. Ten mír, když za kopcem svítá,\n         A             H7   E\n   když vystřídá se s nocí den,\n                    H7           A E\n   a proužek dýmu z dřeva slunce vítá,\n      A           H7     E\n   z kytky motýl vylít' ven.\n\n    E                         A  E\nR: Někdo škrtne sirkou, někdo zpívá,\n    A                   E\n   někdo ještě zkouší spát,\n             H7        A E\n   u potoka do vody se dívá\n    A            H7     E\n   jedna holka, co mám rád.\n\n2. Vlasy sváže do uzlu a kouká,\n   pak vodu dlaní rozčeří,\n   stud jí sluší, tak jako všem holkám,\n   co na svou krásu nevěří.\n\nR:\nmezihra: E H7 A E A H7 E H7 A E A H7 E\nR:\n\n3.  E         H7            A  E\n   Z odpadlýho kousku starý kůry\n   A             H7   E\n   srdce jsem jí udělal\n                    H7          A E\n   a večer, když už začly lítat můry,\n    A              H7      E\n   tajně jí ho do spacáku dal.\n\n         A            H7     E\nR: + [: jedna holka, co mám rád :]"
+    },
+    {
+      "id": "song-28",
+      "num": 28,
+      "artist": "Nedvědi",
+      "title": "Honzík",
+      "category": "Hlavní seznam",
+      "duplicate": false,
+      "content": "Honzík\nNedvědi\n\n   C Ami G C\n         C                     G7\n1. Prsty otlačený od řemínků, náplast na patách,\n             C             Ami         G\n   prach až pod víčkama, sluncem znavený,\n           F\n   čekaj' na nádražích na lavičkách,\n       C          Ami           G\n   až pojede jim ten správnej vlak.\n\n2. Šátky na krku a širáky a páry těžkejch bot,\n   podle doby název pionýr či skaut,\n   co je po jménu, chtěj' na chvilku\n   si vlastní život do svejch rukou vzít.\n            Ami\nR: Přišli zpívat jen a hrát,\n              G           F              C\n   trochu si postěžovat, že se jim moc stejská,\n             Ami\n   že tak strašně máme práce,\n          G           F           C\n   že už nezbývá nám na ně vůbec čas.\n\n3. Vážný, až by člověk brečel, čelem do zdi narážej',\n   potom s natlučeným nosem zase dál,\n   s léty mnohý člověk pochopí\n   a radši zapomene to, co tolik chtěl.\nR: C Ami G C\n"
+    },
+    {
+      "id": "song-29",
+      "num": 29,
+      "artist": "Nedvědi",
+      "title": "Kužel",
+      "category": "Hlavní seznam",
+      "duplicate": false,
+      "content": "Kužel\nNedvědi\n\n              Emi\n1. V kuželu světel půlnočních vlaků koleje, les,\n                                               A\n   tu a tam křídla zmatenejch ptáků, přejetej pes,\n             Ami\n   a v křoví u trati ještě pár tuláků,\n        Emi\n   co hledaj', kde jak spát,\n              G              Ami                Emi\n   kolik je hvězd, tolik je cest, když chceš si hrát.\n\n2. V kamenech tratí tu a tam květ, bláto a mech,\n   s rachotem letí semafor vzhůru, jak jsi se lek',\n   ke skále přitisknutej doufáš,\n   že dveře žádný nebudou vlát,\n   za vlakem vítr bude si s listím akátů hrát.\n         A                       Ami          Emi\nR: Jak stejská se, když tejden vleče se jak pluh,\n          A                     Ami            Emi\n   když práce, spěch a spánek jsou jak jeden kruh.\n\n3. V kuželu světel půlnočních vlaků koleje,les,\n   tu a tam křídla zmatenejch ptáků, přejetej pes,\n   a tichej netopýr nad hlavou přelítne,\n   možná usnul a v světle spad',\n   kolik je hvězd, tolik je cest, když chceš si hrát.\nR:\nR:"
+    },
+    {
+      "id": "song-30",
+      "num": 30,
+      "artist": "Nedvědi",
+      "title": "Růže z papíru",
+      "category": "Hlavní seznam",
+      "duplicate": false,
+      "content": "Růže z papíru\nNedvědi\n\n   Dmi                                 E7           Gmi\n1. Do tvých očí jsem se zbláznil a teď nemám, nemám klid,\n   Ami                      Dmi\n   hlava třeští, asi tě mám rád.\n   Dmi                         E7         Gmi\n   Stále někdo říká: vzbuď se, věčně trhá nit,\n   Ami                         Dmi\n   studenou sprchu měl bych si dát.\n\n     D7                       Gmi\nRef: Na pouti jsem vystřelil, růži z papíru,\n     C7                        F           A7\n     dala sis ji do vlasů, kde hladívám Tě já.\n     Dmi                           Gmi\n     V tomhle smutným světě jsi má naděj na víru,\n        Ami                    Dmi\n     že nebe modrý ještě smysl má.\n\n   Dmi                          E7            Gmi\n2. Přines' jsem ti kytku, no co koukáš, to se má,\n   Ami                        Dmi\n   tak jsem asi jinej, teď to víš.\n   Dmi                            E7           Gmi\n   Možná trochu zvláštní v dnešní době, no tak ať,\n   Ami                      Dmi\n   třeba z ní mou lásku vytušíš.\n\nRef: Na pouti jsem vystřelil..."
+    },
+    {
+      "id": "song-31",
+      "num": 31,
+      "artist": "Nedvědi",
+      "title": "21 Století",
+      "category": "Hlavní seznam",
+      "duplicate": false,
+      "content": "Dvacátý století\nJan Nedvěd\n\n  Ami        \n             \n1. Zastydím se v duši svý\n          E              Ami     \nkdyž některý lidi slyším říct:\n\"Věrnost, cit a přátelství\",\nE                       Ami      \n \nto mám chuť z nich kůži svlíct.\nC                  G             \n \nVždyť je znám a už spoustu let,\nD               Dmi   A     \nz těhle slov si žijou jen\n  C          G       D                Dmi      A       \na každej den dokážou brát pod heslem \"Vem, kde vem\".\n\n     A           A6      A                \n           \nRef: Co dalo nám vlastně do vínku dvacátý století?\n                                            E     \nPár válek, svobodnou maminku, kouřový prokletí.\n  Hmi                                    \n         \nA stovky těch, co se snažej žít z lidí jako my,\ntěch, co svět ženou bůh ví kam\n         E       A   Ami \ndo věčný hluboký tmy.\n\n\n\n2. Každej den musím si znovu říct\n\"Zítřek lepší bude snad\".\nA večer sám přemejšlet o té spoustě zla a zrad.\nHola, hej, no zrovna vy,\nuž máte všechno, co jste mohl mít\na duše nic, nic vám neříká,\ntakže nemáte se o co bít\n\nRef: \nCo dalo nám vlastně do vínku dvacátý století?\nPár válek, svobodnou maminku, kouřový prokletí."
+    },
+    {
+      "id": "song-32",
+      "num": 32,
+      "artist": "Nedvědi",
+      "title": "Máme jen sebe",
+      "category": "Hlavní seznam",
+      "duplicate": false,
+      "content": "Máme jen sebe\nNedvědi\n\nC#m \n \n   C#m                                A\n1. Ještě chvíli unavíme čas, máme jen sebe\n   H                                      C#m\n   a na nočním nebi budem hledat plamínky hvězd. \n                                                     A\n   Tak dlouho jsme se hledali, tak dlouho, Ty mě, já Tebe,\n   H                                       C#m\n   ještě jednou po pěšinkách těl, budem se vést.\n\n   \n     A                                   \nRef: Tisíckrát mi řekneš, že mě ráda máš,\n             E\n     já Tobě tisíckrát až do nebe,\n     F#m                              \n     zas mi hlavu na rameno něžně dáš,\n           As                 C#m \n     vždyť víme - že máme jen sebe.\n\n   \n   C#m                                   A\n2. Nekřičíme, že nás doba bolí, vzdáleni smutku,\n   H                                  C#m\n   unešeni neskutečnou láskou neznáme svět.\n                                       A\n   Po ovoci pozná se strom, a Ty podle skutků,\n     H                                     C#m\n   i smutek má svý hranice a ví, že je jen teď.\n\n\n     A                                   \nRef: Tisíckrát mi řekneš, že mě ráda máš,\n             E\n     já Tobě tisíckrát až do nebe,\n     F#m                              \n     zas mi hlavu na rameno něžně dáš,\n           As                 C#m \n     vždyť víme - že máme jen sebe.\n\n   \n   C#m                                A\n3. Ještě chvíli unavíme čas, máme jen sebe\n   H                                      C#m\n   a na nočním nebi budem hledat plamínky hvězd. \n                                                     A\n   Tak dlouho jsme se hledali, tak dlouho, Ty mě, já Tebe,\n   H                                       C#m\n   ještě jednou po pěšinkách těl, budem se vést. \n\n\n     A                                   \nRef: Tisíckrát mi řekneš, že mě ráda máš,\n             E\n     já Tobě tisíckrát až do nebe,\n     F#m                               \n     zas mi hlavu na rameno něžně dáš,\n           As                 C#m \n     vždyť víme - že máme jen sebe. \n\n\n C#m, A, H, C#m\n C#m, A, H, C#m\n\n\n     A                                   \nRef: Tisíckrát mi řekneš, že mě ráda máš,\n             E\n     já Tobě tisíckrát až do nebe,\n     F#m                               \n     zas mi hlavu na rameno něžně dáš,\n           As                 C#m \n     vždyť víme - že máme jen sebe."
+    },
+    {
+      "id": "song-33",
+      "num": 33,
+      "artist": "Spirituál",
+      "title": "Žízeň",
+      "category": "Hlavní seznam",
+      "duplicate": false,
+      "content": "Žízeň\nSpirituál kvintet\n\n        C                   Fmaj7        C\n1. Když kapky deště buší na rozpálenou  zem,\n                            Fmaj7      C\n   já toužím celou duší dát živou vodu všem,\n                                 Fmaj7       C\n   už v knize knih je psáno: bez vody  nelze žít,\n                             Fmaj7       C\n   však ne každému je dáno z řeky pravdy pít.\n\n          G             C C7\nR: Já mám žízeň, věčnou žízeň,\n         F               C\n   stačí říct, kde najdu vláhu\n         F              G\n   a zchladím žáhu pálivou,\n                           C C7\n   ó, já mám žízeň, věčnou žízeň,\n         F               C\n   stačí říct, kde najdu vláhu,\n           F  C    F C    F C    \n   a zmizí ží-zeň, žízeň, žízeň.\n\n   C                              Fmaj7   Ami G C\n2. Stokrát víc než slova hladká jeden čin znamená,\n                           Fmaj7      C\n   však musíš zadní vrátka nechat zavřená,\n                              Fmaj7 Ami G C\n   mně čistá voda schází, mně chybí její třpyt,\n                               Fmaj7     C\n   vždyť z moře lží a frází se voda nedá pít. R:\n\n   C                  Fmaj7 Ami G C\n3. Jak vytékají říčky zpod úbočí hor,\n                           Fmaj7      C\n   tak pod očními víčky já ukrývám svůj vzdor,\n                             Fmaj7 AmiG C\n   ten pramen vody živé má v sobě každý z nás\n                           Fmaj7          C\n   a vytryskne jak gejzír, až přijde jeho čas. \n\n         \nR 2x ...a zmizí ží-zeň."
+    },
+    {
+      "id": "song-34",
+      "num": 34,
+      "artist": "Spirituál",
+      "title": "Za svou pravdou",
+      "category": "Hlavní seznam",
+      "duplicate": false,
+      "content": "Za svou pravdou stát\nSpirituál kvintet\n\nCapo II\npředehra pro solo 2 kytara \nAmi, G, Ami, G, Ami,\nAmi, G, F, Ami, E, Ami\n            \n \n       Ami                   G          Ami\n1. Máš všechny trumfy mládí a ruce čistý máš,\n        Dmi         Ami         E           Ami\n   jen na tobě teď záleží, na jakou hru se dáš.\n\n             Ami            E          E7             Ami\nR: [:Musíš za svou pravdou stát, musíš za svou pravdou stát :]\n\n\n2. Už víš, kolik co stojí, už víš, co bys' rád měl,\n\n   už ocenil jsi kompromis a párkrát zapomněl\n\n \nR:[:Že máš za svou pravdou stát,že máš za svou pravdou stát :]\n\n  \n3. Už nejsi žádný elév, co prvně do hry vpad',\n\n   už víš, jak s králem ustoupit a jak s ním dávat mat.\n\n \nR:[:Takhle za svou pravdou stát,takhle za svou pravdou stát :]\n\n \n4. Teď přichází tvá chvíle, teď nahrává ti čas,\n\n   tvůj sok poslušně neuhnul - a ty mu zlámeš vaz!\n\n \nR: [:Neměl za svou pravdou stát,neměl za svou pravdou stát :]\n\n\n5. Tvůj potomek ctí tátu, ty vštěpuješ mu rád\n\n   to heslo, které dobře znáš z dob, kdy jsi býval mlád.\n\n     \n6. Máš všechny trumfy mládí a ruce čistý máš,\n\n   jen na tobě teď záleží, na jakou hru se dáš\n\n     \nR: [:Musíš za svou pravdou stát, musíš za svou pravdou stát :] 2x"
+    },
+    {
+      "id": "song-35",
+      "num": 35,
+      "artist": "Spirituál",
+      "title": "Boží mlýny",
+      "category": "Hlavní seznam",
+      "duplicate": false,
+      "content": "Mlýny\nSpirituál kvintet\n\n        G              \nRef: (: Slyším mlýnský kámen, jak se otáčí,\n           C              C7               G          \n        já slyším mlýnský kámen, jak se otáčí,\n           G                     H7        Emi\n        já slyším mlýnský kámen, jak se otáčí,\n         D  G      D      C    G     G\n        otá-čí, otáčí, otáčí... :)  jééé\n\n   G                             \n1. Ty mlýny melou celou noc, melou celý den,\n         C                 G           \n   melou bez výhod a melou stejně všem,\n  \n   melou doleva jen a melou doprava,\n         A                         D\n   melou pravdu i lež, když zrovna vyhrává,\n         G                \n   melou otrokáře, melou otroky,\n         C                     G\n   melou na minuty, na hodiny, na roky,\n         H7              Emi    \n   melou pomalu a jistě, ale melou včas,\n   C     G      D      G\n   já už slyším jejich hlas.\n\n\n     G\nRef: Slyším mlýnský kámen, jak se otáčí...\n\n\n         G             \n2. Ó, já chtěl bych aspoň na chvíli být mlynářem,\n         C7                     G\n   pane, já bych mlel, až by se chvěla zem,\n       \n   to mi věřte, uměl bych dobře mlít,\n           A7                     D\n   já bych věděl komu ubrat, komu přitlačit,\n            G   C        G\n   ty mlýny čekají někde nad námi,\n            C          G\n   až zdola zazní naše volání,\n            H7           Emi    \n   až zazní jeden lidský hlas \n    C         G    D    G\n   \"no tak už melte, je čas\"\n\n        G              \nRef: (: Slyším mlýnský kámen, jak se otáčí,\n           C              C7               G          \n        já slyším mlýnský kámen, jak se otáčí,\n           G                     H7        Emi\n        já slyším mlýnský kámen, jak se otáčí,\n         D  G      D      C    G     G\n        otá-čí, otáčí, otáčí... :)  jééé"
+    },
+    {
+      "id": "song-36",
+      "num": 36,
+      "artist": "Spirituál",
+      "title": "Zdál se mi sen",
+      "category": "Hlavní seznam",
+      "duplicate": false,
+      "content": "Soudný den\nSpirituál kvintet\nCC#DEsEFF#GAsABH\n     Ami\n1. Zdál se mi sen, že se nebe hroutí,\n     G\n   zdál se mi sen o poslední pouti,\n     Ami                                         Emi    Ami\n   zdál se mi sen, že všechno seberou ti, v ten soudný den.\n    Ami\n2. Kam běžet mám, Slunce rychle chladne,\n   G\n   kam běžet mám, měsíc na zem spadne,\n   Ami                                      Emi    Ami\n   kam běžet mám, moře už je na dně, v ten soudný den.\n   Ami\n3. Stůj, nechoď dál, času už je málo,\n   G\n   stůj, nechoď dál, míň, než by se zdálo,\n   Ami                                       Emi    Ami\n   stůj, nechoď dál, otevři se, skálo, v ten soudný den.\n   Ami\n4. Pán tě zavolá, má pro každého místo,\n   G\n   Pán tě zavolá, jen kdo má duši čistou,\n   Ami                                         Emi    Ami\n   Pán tě zavolá, sám nedokázal bys to, v ten soudný den.\n    Ami                       G\nR: Soudí, soudí pány, slouhy, soudí, soudí hříšné touhy,\n   Ami                           E   H   E\n   soudí, soudí, výčet pouhý, á - á - á - á\n     Ami\n5. V tom se probudíš, to byl jen sen,\n     F\n   v tom se probudíš, to byl jen sen,\n     Dmi                               Ami E     Ami\n   v tom se probudíš, to byl jen sen, jen pouhý sen.\n6.=1.\n   Ami\n7. Zdál se mi sen, já stojím na svém místě,\n   G\n   zdál se mi sen, mé svědomí je čisté,\n     Ami                             F  Ami E      Ami\n   zdál se mi sen, jen jedno vím jistě: je soudný den!"
+    },
+    {
+      "id": "song-37",
+      "num": 37,
+      "artist": "Spirituál",
+      "title": "Mojžíš",
+      "category": "Hlavní seznam",
+      "duplicate": false,
+      "content": "Mojžíš\n\n1. Řek jednou Mojžiš lidu svému: \nPrišel čas,\ndnes v noci tiše vytratí se \nkaždý z nás.\n\nMává, mává nám všem\nsvobodná zem.\nJa říkam rovnou,\nkaždý ať s tím počíta,\nže naše cesta ke štestí\nje trnitá.\nMává, mává nám všem\nsvobodná zem.\n\nR:  Kdo se bojí vodou jít,\nten podle tónu faraónů musí žít.\nMává, mává nám všem\nsvobodná zem.\n\n2. Až první krůček\nbude jednou za námi,\ntak nikdo nesmí zaváhat,\ndát na fámy.\nMává, mává nám všem\nsvobodná zem.\n\nPak tehle vandr\nvšem potomkům ukáže,\nže šanci má jen ten,\nkdo má dost kuráže.\nMává, mává nám všem\nsvobodná zem.\n\nR:  Kdo se bojí vodou jít,\nten podle tónu faraónů musí žít.\nMává, mává nám všem\nsvobodná zem.\n\n3. Tenhle starý příběh\nVám tu vykládám,\nať každý ví,\nže rozhodnout se musí sám.\nMává, mává nám všem\nsvobodná zem.\n\nR:  Kdo se bojí vodou jít,\nten podle tónu faraónů musí žít.\nMává, mává nám všem\nsvobodná zem."
+    },
+    {
+      "id": "song-38",
+      "num": 38,
+      "artist": "Spirituál",
+      "title": "Kocábka",
+      "category": "Hlavní seznam",
+      "duplicate": false,
+      "content": "Kocábka\nSpirituál kvintet\n\n  G                    D7    G                    D7   G\n[:Já mám kocábku náram-náram-náram, kocábku náram-náramnou:]\n\n   G                                         G       D7   G\n1. Pršelo a blejskalo se sedm neděl, kocábku náram-, náramnou.\n   G                                           G       D7   G\n   Noe nebyl překvapenej, on to věděl, kocábku náram-, náramnou.\n\n  G                    D7    G                    D7   G\n[:Já mám kocábku náram-náram-náram, kocábku náram-náramnou:]\n\n   G                                               D7   G\nR: Archa má cíl, archa má směr, plaví se k Araratu na sever.\n\n  G                    D7    G                    D7   G\n[:Já mám kocábku náram-náram-náram, kocábku náram-náramnou:]\n\n\n   G                                            G       D7   G\n2. Šém, Chám a Jáfet byli bratři rodní, kocábku náram-, náramnou.\n   G                                            G       D7   G\n   Noe si je svolal ještě před povodní, kocábku náram-, náramnou.\n\n   G                                       G       D7   G\n3. Kázal jim uložiti ptáky, savce, kocábku náram-, náramnou.\n   G                                              G       D7   G\n  \"Ryby nechte, zachrání se samy hladce.\" kocábku náram-, náramnou.\n\n\n  G                    D7    G                    D7   G\n[:Já mám kocábku náram-náram-náram, kocábku náram-náramnou:]\n\n   G                                               D7   G\nR: Archa má cíl, archa má směr, plaví se k Araratu na sever.\n\n  G                    D7    G                    D7   G\n[:Já mám kocábku náram-náram-náram, kocábku náram-náramnou:]\n\n   G                                               G       D7   G\n4. Přišla bouře, zlámala jim pádla, vesla, kocábku náram-, náramnou.\n   G                                           G       D7   G\n   tu přilétla holubice, snítku nesla, kocábku náram-, náramnou.\n   G                                          G       D7   G\n\n5. Na břehu pak vyložili náklad celý, kocábku náram-, náramnou.\n   G                                             G       D7   G\n   ještě že tu starou dobrou archu měli, kocábku náram-, náramnou.\n\n  G                    D7    G                    D7   G\n[:Já mám kocábku náram-náram-náram, kocábku náram-náramnou:]\n\n   G                                               D7   G\nR: Archa má cíl, archa má směr, plaví se k Araratu na sever.\n\n  G                    D7   G                     D7   G\n[:Já mám kocábku náram-náram-náram, kocábku náram-náramnou:]\n  G                    D7    G                    D7   G\n[:Já mám kocábku náram-náram-náram, kocábku náram-náramnou:]\n\nG                    D7     G             D7         G\nJá mám kocábku náram-náram-náram, kocábku náram-náramnou!"
+    },
+    {
+      "id": "song-39",
+      "num": 39,
+      "artist": "Spirituál",
+      "title": "Tak jen pojď",
+      "category": "Hlavní seznam",
+      "duplicate": false,
+      "content": "Tak jen pojď\nSpirituál kvintet\n\n\n            A\nR: Tak jen pojď - pojď, nestůj, nekřič, nebouchej,\n         D7\n   pojď dál - pojď dál a klidně naslouchej,\n          A\n   sem k nám - důvod žádný nehledej\n         E\n   pojď dál - vždyť můžeš, jenom chtěj.\n        A\n   Tak pojď - vždyť ty máš co nám říct,\n         D7\n   sem k nám - pojď dál ať je nás víc,\n            A\n   tak jen pojď, pojď, postup dál\n      D7\n   a zpívej z plných plic, čeho by ses bál,\n            A    E                  A\n   tak jen pojď - stačí jen vejít k nám.\n\n        A\n1. Nás vůbec nesouží - už ne,\n           D7\n   že nám noty padaj do louží - už ne,\n            A\n   že náš zpěv nezná bontónů - už ne,\n               E\n   že pro nás nezní potlesk salónů - jé!\n        A\n   Nás lijavec nezmáčí - už ne,\n            D7\n   nepíchá trní, bodláčí - už ne,\n            A                      E          A\n   zkrátka toho boty netlačí, kdo přidá se k nám.\nR:\n\n2. Teď slyším srdce bít - bim bam,\n   to bouchá si svůj věčný hit - bim bam,\n   do jeho rytmu dej správný tón - bim bam,\n   ať zmizí problém Babylón - jé!\n   Nás lijavec nezmáčí - už ne,\n   nepíchá trní, bodláčí - už ne,\n   zkrátka toho boty netlačí, kdo přidá se k nám.\nR:\n\n         A     D     E               D  A\nTak jen pojď, pojď, pojď, pojď sem k nám!"
+    },
+    {
+      "id": "song-40",
+      "num": 40,
+      "artist": "Spirituál",
+      "title": "Bible",
+      "category": "Hlavní seznam",
+      "duplicate": false,
+      "content": "Bible\nNedvědi\n\n          G            G7          C\n1. Mámo, řekni, co to máš, jakou knížku v rukách máš,\n          G                  D7           G\n   černej obal s křížkem v dlaních schováváš,\n                             G7           C\n   řekni, proč s ní chodíš spát, chci to tajemství tvé znát,\n         G           D7         G\n   dospělý jsem, už nemusíš se bát.\n           G           G7          C           G\nR: Zákon dnů, co kolem nás dával svět a dával čas,\n            Ami         C            G\n   bible skrývá to, co měl by nosit den,\n                      G7            C            G\n   zanechá ti v duši pláč, proč to všechno je a nač,\n        Ami              C          G\n   pomáhá, když na dně zmírá touhy sen.\n          G        G7            C    \n2. Staré listy otvírám, čtu si slova, vždyť je znám,\n         G            D7           G \n kdo to psal, řekni, mámo, kdo to psal,\n                      G7          C  \n ten nás musel dobře znát, život žít snad tisíckrát,\n          G      D7      G   \nzas ji schovej, mámo, každej by se smál.\nR:"
+    },
+    {
+      "id": "song-41",
+      "num": 41,
+      "artist": "Žalman",
+      "title": "Mys horn",
+      "category": "Hlavní seznam",
+      "duplicate": false,
+      "content": "Mys Horn\nŽalman\n\n           G     D/F#      Ami\n1. Až ti svíčka v srdci dohoří,\n          C           Cmi    G\n   odpluješ mi ve snu na mys Horn,\n                 D/F#      Ami      \n   hlavu schovám na tvém pohoří\n     C         D       G    C/G G\n   a zavolá mě z dálky zvon.\n\n    G         C  G      Emi        Ami G\nR: Že se mi stýská doma pod velkou strání,\n           C       G    A/C#   Cmaj7       G   C/G G\n   kradu květinám pel a stírám vrásky na rukou.\n              C  G        Emi         Ami G\n   Že se mi stýská, nejsi po pohříchu k mání,\n       C       G      A/C#      Cmaj7    G     C/G G\n   zas obeplouvám jak trosečník tvůj mys Horn.\n\n2. Až ti víčka spadnou do noci,\n   zastaví se na tvém těle čas,\n   nebude nám dvěma pomoci,\n   ve vlnách se utopíme zas.\n\nR:\n\n3. Pak se ráno s někým probudíš\n   a nebude to právě on,\n   jako střela z lásky odletíš\n   ke mně do přístavu na mys Horn.\n\nR:"
+    },
+    {
+      "id": "song-42",
+      "num": 42,
+      "artist": "Žalman",
+      "title": "Jantarová země",
+      "category": "Hlavní seznam",
+      "duplicate": false,
+      "content": "Jantarová země\nŽalman\n\n                  C                   Ami\n1. Do splašenejch koní, už zase lovci střílí,\n            C                 Emi\n   ulicí je ženou, dolů k ohradám.\n              Dmi                  Ami\n   Zítra jako vloni, hra je pro ně dohraná,\n               Dmi              Ami\n   bujný hlavy skloní, někam do trávy.\n\n     Dmi              Ami\nRef: Krá, až si kabát změní,\n     Dmi                 Ami\n     krá, bílé vrány odletí,\n     Dmi              Ami\n     krá, v jantarový zemi\n          F                Emi\n     přistanou v jiném století.\n\n  Dmi, Ami, Dmi, Ami\n\n2. Zamčený jsou stáje, kat už hřívy stříhá,\n   lovčí král je v kapli, po stý korunován.\n   Sníh pomalu taje, těla stromů se probouzí,\n   v jantarový zemi, bude zas co pít.\n\nRef:\n\nDmi, Ami, Dmi, Ami, Dmi, Ami, Dmi, Ami"
+    },
+    {
+      "id": "song-43",
+      "num": 43,
+      "artist": "Žalman",
+      "title": "Všechny cesty začínají k ránu",
+      "category": "Hlavní seznam",
+      "duplicate": false,
+      "content": "Všechny cesty začínají k ránu\nŽalman\n\n  D        G          D       D\n1. Stávají ve frontách na pozlátko,\n     D         G               D      \n   bledé ženy, včera dívky z měst,\n      G                        D       \n   a doufají, až splatí všechny splátky,\n    G              Em7\n   že koupí jednu z dobrejch cest.\n\n     D            Gmaj7         D      Dsus4 D\n2. Stromům kreslí podzim další vrásky,\n    D          Gmaj7      D     Dsus4 D\n   milenci šli někam domů spát,\n    G           G        D     Dsus4 D\n   prominentní synáčkové zlobí\n     Emi       G     Emi\n   a klasikové mohou hrát.\n\n   D             Gmaj7       D    Dsus4 D\n3. Všechny cesty začínají k ránu\n    D         Gmaj7  D       Dsus4 D\n   po chudé a krátké snídani\n     G           G          D    Dsus4 D\n   a málem věříš na pitomou fámu,\n      Emi              G     Emi\n   že ti není šestnáct a pár dní.\n\n    D            Gmaj7       D       Dsus4 D\n4. Tak se díváš, pokud možno zpříma,\n    D               Gmaj7    D       Dsus4 D\n   na hvězdy, které jsou nám vzdálený,\n          G          G       D       Dsus4 D\n   když v limuzínách letí do neznáma,\n      Emi         G    Emi\n   my v hospodách jsme zavření.\n\n       D           Gmaj7       D     Dsus4 D\n5. Jen tuláci jsou stejný jako kdysi,\n    D                Gmaj7   D       Dsus4 D\n   brázdí světem jak ty, můj anděli,\n     G           G             D     Dsus4 D\n   a věří, že si najdou tichej domov\n     Emi             G      Emi\n   někde v posledním údolí, jenže:\n\n     D           Gmaj7      D     Dsus4 D\n6. Všechny cesty začínají k ránu\n    D         Gmaj7  D         Dsus4 D\n   po chudé a krátké snídani\n     G           G          D    Dsus4 D\n   a málem věříš na pitomou fámu,\n      Emi              G     Emi\n   že ti není šestnáct a pár dní.\n\n7. Na na na ..."
+    },
+    {
+      "id": "song-44",
+      "num": 44,
+      "artist": "Žalman",
+      "title": "Všech vandráků múz",
+      "category": "Hlavní seznam",
+      "duplicate": false,
+      "content": "Všech vandráků múza\nŽalman\n\n\n   G                       F         G\n1. Přišla k nám znenadání, hubená až hrůza,\n     F            G     Am                G\n   a řekla, že je múza, všech vandráků z Čech.\n   G                              F         G\n   To nebyl hřích, po nocích, než po kytaře sáhla,\n   F              G        Am          Emi\n   tak nám chleba kradla a čmárala po zdech.\n\n\n     Emi D G     C         G         C               G\nRef: Ha-le-luja, zavírá se brána, my zpívat chcem do rána,\n     C          G\n     než napadá sníh.\n     Emi D G     C            G     C              G  \n     Ha-le-luja, kteroupak si dáme, než skončíme s ránem\n            C       G     \n     na hřbitově obutých.\n\n\n G, F, G, F, G, Am, G\n\n\n   G                     F          G\n2. Na Moravě z demižónu, dobré víno pila,\n   F             G     Am               G\n   pak mezi námi žila, spoustu hezkejch dní.\n   G                         F           G\n   Až jeden pán, v limuzíně, začal po ní toužit,\n   F              G         Am          Emi\n   budeš mi holka sloužit a oženil se s ní.\n\n\n     Emi D G     C         G\nRef: Ha-le-luja, zavírá se brána....\n\n\nG, F, G, F, G, Am, G\n\n\n   G                       F           G\n3. Každou noc po milování, skládala mu hity\n   F            G     Am           G\n   a kašlala na city, na obyčejnej lid.\n   G                       F             G\n   Za pár let, tahle můza, dneska služka Mici\n   F           G       Am            Emi\n   skončila na ulici a pod mostem má byt.\n\n\n     Emi D G     C         G         C               G\nRef: Ha-le-luja, zavírá se brána, my zpívat chcem do rána,\n     C          G\n     než napadá sníh.\n     Emi D G     C            G     C              G  \n     Ha-le-luja, kteroupak si dáme, než skončíme s ránem\n            C       G     \n     na hřbitově obutých.\n\n\nG, F, G, F, G, Am, G\n\n\n   G                         F              G\n*: Vraťte nám, vraťte nám tu všech vandráků múzu,\n      F          G      F     G\n   má roztrhanou blůzu, hm hm hm ..."
+    },
+    {
+      "id": "song-45",
+      "num": 45,
+      "artist": "Žalman",
+      "title": "Každé ráno boty zouval",
+      "category": "Hlavní seznam",
+      "duplicate": false,
+      "content": "Rána v trávě\nŽalman\n   \n     Am              G       Am             G\nRef: Každý ráno boty zouval, orosil si nohy v trávě,\n     Am                   G      Am   Em    Am\n     že se lidi mají rádi doufal a procitli právě.\n                       G      Am              G\n     Každý ráno dlouze zíval, utřel čelo do rukávu,\n     Am                        G      Am     Em      Am\n     a při chůzi tělem sem tam kýval, před sebou sta sáhů.\n\n\n   C      G   F     C       Am  G     C\n1. Poznal Moravěnku krásnou a vínečko ze zlata,\n             G     F   C      Am Em    Am\n   v Čechách slávu muzikantů, umazanou od bláta.\n\n\n     Am              G       Am             G\nRef: Každý ráno boty zouval, orosil si nohy v trávě...\n\n\n   C      G     F    C      Am   G     C\n2. Toužil najít studánečku, a do ní se podívat,\n         G      F      C      Am    Em     Am\n   by mu řekla: proč holečku, musíš světem chodívat.\n\n\n   C    G     F     C     Am      G     C\n3. Studánečka promluvila: to ses' musel nachodit,\n         G     F      C      Am       Em    Am\n   abych já Ti pravdu řekla, měl ses' jindy narodit.\n\n\n     Am              G       Am             G\nRef: Každý ráno boty zouval, orosil si nohy v trávě,\n     Am                   G      Am   Em    Am\n     že se lidi mají rádi doufal a procitli právě.\n                       G      Am              G\n     Každý ráno dlouze zíval, utřel čelo do rukávu,\n     Am                        G      Am     Em      Am\n     a při chůzi tělem sem tam kýval, před sebou sta sáhů,\n            Em      Am           Em      Am\n     před sebou sta sáhů, před sebou sta sáhů.                                          \n"
+    },
+    {
+      "id": "song-46",
+      "num": 46,
+      "artist": "Žalman",
+      "title": "Ráno bylo stejný",
+      "category": "Hlavní seznam",
+      "duplicate": false,
+      "content": "Ráno bylo stejný\nŽalman\n\n    A                       C#mi       E\n1. Stál na zastávce s vypůjčenou kytarou,\n     Hmi        D      E            A\n   v druhý ruce holku, to zavazadlo svý,\n     F#mi                    E\n   a tý holce v sáčku řek':\"Dobrýtro, miláčku,\n   D          A        F#7                   Hmi E7      A\n   podívej se do dáli, uvidíš dvě smutný koleje na silnici.\"\n \n   A                        C#mi          E\n2. Ráno bylo stejný, stejný pivo, stejný blues,\n   Hmi      D     E          A\n   ospalí a nudní byli po flámu,\n      F#mi                  E\n   kouřili partyzánku, dým foukali do vánku,\n   D         A        F#7                   Hmi E7      A\n   dívali se do dáli, viděli dvě smutný koleje na silnici.\n\n   E                 D       A D A D A\nR: Ráno bylo stejný, nesváteční, \n   E                  D      A D A D A\n   na tvářích počasí proměnlivý, \n   E             D           A \n   rádio hlásilo: na blatech svítá, \n   F#7                    Hmi E    A D A\n   každej byl tak trochu sám, hmmm... \n\n   A                         C#mi         E\n3. Holka, zvedej kotvy, nikdo nás už nebere,\n   Hmi      D         E           A\n   pojedeme po svejch do podnájmu žít,\n     F#mi                 E\n   koupíme na splátky jízdenku tam a zpátky,\n   D            A      F#7                   Hmi    E7      A\n   až omrzí nás dálky, budem jak dvě smutný koleje na silnici.\n\nR:"
+    },
+    {
+      "id": "song-47",
+      "num": 47,
+      "artist": "Žalman",
+      "title": "Pramen lásky",
+      "category": "Hlavní seznam",
+      "duplicate": false,
+      "content": "Pramen lásky\nNezmaři\n\n         D\n1. Když potkal jsem tě tenkrát zmáčenou\n      C                       G\n   a ranní tramvaj odzváněla pátou,\n                     Emi              Hmi\n   nad horkým čajem naslouchal tvým snům,\n       G                                A7\n   přál jsem si být ránem všech tvých dnů.\n\n          D(E)        G(A)    D(E)\nR: Jako proutku mávnutí sílu mít,\n                       G(A)      D(E)\n   z dlaní smůlou pálených vodu pít,\n                      G(A)\n   živou vodu v pohádkách jen dávají,\n                        Emi(F#mi) Hmi(C#mi) D7(E7)\n   pramen lásky hledám dál potají.\n\n    D \n2. Časem splnily se všechny přání tvý:\n          C                           G\n   velký auto, velkej dům a spousta známých,\n                      Emi              Hmi\n   zážitky z míst, který jsem z knížek znal,\n           G                        A7\n   prostě život dával víc a míň si bral.\n\nR:\n    D \n3. Kolem míhají se stíny všedních dnů\n      C                            G\n   a místo barevnejch snů prázdný rámy,\n                 Emi            Hmi\n   i plány, o který jsem kdysi stál,\n          G                        A7\n   vzal strejda Čas a odnes mi je v dál.\n\nR:\nR:"
+    },
+    {
+      "id": "song-48",
+      "num": 48,
+      "artist": "Žalman",
+      "title": "Bodláky ve vlasech",
+      "category": "Hlavní seznam",
+      "duplicate": false,
+      "content": "Bodláky ve vlasech\nNezmaři\n\n[Capo 4]\n(Ona) G             Emi     Ami     D\n1. Do vlasů bláznivej kluk mi bodláky dával,\n    Emi      C          F            D\n   za tuhle kytku pak všechno chtěl mít,\n         G      D     Ami       H7\n   svatební menuet mi na stýblo hrával,\n   C          D      G    D7\n   že prej se musíme vzít.\n\n(Oba)  G      Emi     Ami       D\n2. Zelený, voňavý, dva prstýnky z trávy,\n   Emi      C         F        D\n   copak si holka víc může tak přát,\n        G      D       Ami        H7\n   doznívá menuet, čím dál míň mě baví\n    C        D         G   G\n   na tichou poštu si hrát.\n\n(Ona) Emi              D       Emi                 D\nR: Bez bolesti divný trápení, suchej pramen těžko pít,\n     G        C      Edim   H7\n   zbytečně slova do kamení sít,\n   G7               C       F                 B\n   na košili našich zvyků vlajou nitě od knoflíků,\n   Es       C        Es        G    G7\n   jeden je Muset a druhej je Chtít.\n      \n(On)  C               Ami     Dmi     G\n3. Do vlasů bláznivej kluk ti bodláky dával,\n    Ami      F          B            G\n   za tuhle kytku pak všechno chtěl mít,\n          C     G     Dmi       E\n   svatební menuet ti na stýblo hrával:\n    F         G       C    G\n   my dva se musíme vzít.\n\n(Oba)   C    Ami     Dmi      G\n4. Zelený voňavý dva prstýnky z trávy\n  Ami (On)    F         B         G\n   nejsem si jistej, že víc umím dát,\n          C         G        Dmi        E\n   vracím se zkroušenej, ale dobrý mám zprávy\n    F       G          C    D7\n   o tom že dál tě mám rád.\n\n(Oba)   G       Emi     Ami        D7   \n5. Zelený, voňavý, dva prstýnky z trávy,\n   Emi      C          F       D\n   copak si my dva víc můžeme přát,\n           G       D       Ami      H7\n   dál nám zní menuet a tím míň nás baví\n   C         D        G     D7\n   na tichou poštu si hrát\n   G    Em  Am  D7     G    Em  Am  D7       G  Em  Am  D7  G\n   Zelený, voňavý .....prstýnky voňavý...... z trávy zelený "
+    },
+    {
+      "id": "song-49",
+      "num": 49,
+      "artist": "Žalman",
+      "title": "Divoký horský tymián",
+      "category": "Hlavní seznam",
+      "duplicate": false,
+      "content": "Divokej horskej tymián\nŽalman\n\n D, G, D, G, D, \n G, F#m7, F#m, Em, G, \n D, G, D, Dsus4 \n\n   D            G        D          G           D \n1. Dál za vozem spolu šlapem, někdo rád a někdo zmaten, \n          G           F#m7  F#m\n   kdo se vrací, není sám, \n         Em                G             D     G   D   Dsus4 \n   je to věc, když pro nás voní, z hor divokej tymián. \n\n\n   D            G        D            G               D\n2. Léto, zůstaň dlouho s námi, dlouho hřej a spal nám rány,       \n         G           F#m7   F#m\n   až po okraj naplň džbán, \n         Em                G             D     G   D   Dsus4\n   je to věc, když pro nás voní, z hor divokej tymián.\n\n\n     D   G             D              G        F#m7  F#m\nRef: Podívej, jak málo stačí, když do vázy natrhám \n           Em         G            D     G   D \n     bílou nocí k milování z hor divokej tymián.  \n\n \n D, G, D, G, D, \n G, F#m7, F#m, Em, G, \n D, G, D, Dsus4 \n\n   D            G       D              G             D\n3. Dál za vozem trávou, prachem, někdy krokem, někdy trapem, \n          G          F#m7   F#m\n   kdo se vrací dolů k nám,\n         Em                G           D       G   D   Dsus4\n   je to věc, když pro nás voní, z hor divokej tymián. \n        \n   \n     D   G             D              G        F#m7  F#m\nRef: Podívej, jak málo stačí, když do vázy natrhám \n           Em         G            D     G   D \n     bílou nocí k milování z hor divokej tymián. "
+    },
+    {
+      "id": "song-50",
+      "num": 50,
+      "artist": "Wabi Daněk",
+      "title": "Bedna od whiskey",
+      "category": "Hlavní seznam",
+      "duplicate": false,
+      "content": "Bedna vod whisky\nMiki Ryvola\n\n   Ami           C        Ami         E7\n1. Dneska už mně fóry ňák nejdou přes pysky,\n   Ami              C           Ami   E7      Ami\n   stojím s dlouhou kravatou na bedně vod whisky,\n   Ami              C            Ami      E7\n   stojím s dlouhým vobojkem jak stájovej pinč,\n   Ami         C            Ami     E7     Ami    A\n   tu kravatu, co nosím, mi navlík' soudce Lynč.\n\n   A               D         E         A\nR: Tak kopni do tý bedny, ať panstvo nečeká,\n                         D          E        A\n   jsou dlouhý schody do nebe a štreka daleká\n                D          E       A\n   do nebeskýho baru, já sucho v krku mám,\n     A              D         E              Ami 4x\n   tak kopni do tý bedny, ať na cestu se dám.\n\n   Ami             C        Ami        E7\n2. Mít tak všechny bedny od whisky vypitý,\n   Ami           C            Ami   E7  Am\n   postavil bych malej dům na louce ukrytý,\n   Ami           C           Ami            E7\n   postavil bych malej dům a z vokna koukal ven\n   Ami                   C       Ami      E7     Am    A\n   a chlastal bych tam s Bilem a chlastal by tam Ben.\n   \nR: Tak kopni do tý bedny, ...\n\n   Ami           C          Ami           E7\n3. Kdyby jsi se, hochu, jen porád nechtěl rvát,\n   Ami         C         Ami   E7    Am\n   nemusel jsi dneska na týhle bedně stát,\n   Ami              C        Ami          E7\n   moh' jsi někde v suchu tu svoji whisku pít,\n   Ami         C         Ami  E7   Am   A\n   nemusel jsi dneska na krku laso mít.\n   \nR: Tak kopni do tý bedny, ...\n \n      Ami          C          Ami       E7\n4. Až kopneš do tý bedny, jak se to dělává,\n   Ami        C            Ami   E7  Am\n   do krku mi zvostane jen dírka mrňavá,\n   Ami         C        Ami           E7\n   jenom dírka mrňavá a k smrti jenom krok,\n   Ami            C       Ami    E7  Am   A\n   mám to smutnej konec a whisky ani lok.\n \n       A           D         E           A\nR: Tak kopni do tý bedny, ať panstvo nečeká,\n        A             D         E          A \n   jsou dlouhý schody do nebe a štreka daleká\n      A         D        E            A\n   do nebeskýho baru, já sucho v krku mám\n       A           D\n   tak kopni do tý bedny.  "
+    },
+    {
+      "id": "song-51",
+      "num": 51,
+      "artist": "Wabi Daněk",
+      "title": "Rosa na kolejích",
+      "category": "Hlavní seznam",
+      "duplicate": false,
+      "content": "Rosa na kolejích\nWabi Daněk\n\n C, Dmi, Emi, Esm, C\n\n\n   C               Dmi       Emi            C  \n1. Tak, jako jazyk stále naráží na vylomený zub,\n             Dmi              Emi               C \n   tak se vracím k svýmu nádraží, abych šel zas dál,\n              F        G7     Ami            Adim\n   přede mnou stíny se plouží a nad krajinou krouží,\n            Dmi  Emi              C     \n   podivnej pták,       pták nebo mrak.\n\n\n     C           Dmi        Emi          C     \nRef: Tak do toho šlápni, ať vidíš kousek světa,\n                   Dmi    Emi  Dmi    C   \n     vzít do dlaně dálku, zase jednou zkus.\n                Dmi    Emi    Dmi   C   \n     Telegrafní dráty, hrajou Ti už léta,\n                  Dmi Esm Emi  Dmi   C    \n     to nekonečně dlouhý   monotónní blues,\n     C                        Dmi Esm  Emi  Dmi    C\n     je ráno, je ráno, nohama stíráš   rosu na kolejích.\n\n\n    C           Dmi         Emi            C  \n 2. Pajda dobře hlídá pocestný, co se nocí toulaj', \n   C           Dmi        Emi                  C     \n   co si radši počkaj' až se stmí a pak šlapou dál,\n          F           G7     Ami          Adim\n   po kolejích táhnou bosí a na špagátu nosí,\n              Dmi Emi        C   \n   celej svůj dům,    deku a rum.\n\n\n     C           Dmi        Emi          C     \nRef: Tak do toho šlápni, ať vidíš kousek světa,\n                   Dmi    Emi  Dmi    C   \n     vzít do dlaně dálku, zase jednou zkus.\n                Dmi    Emi    Dmi   C   \n     Telegrafní dráty, hrajou Ti už léta,\n                  Dmi Esm Emi  Dmi   C    \n     to nekonečně dlouhý   monotónní blues,\n     C                        Dmi Esm  Emi  Dmi    C\n     je ráno, je ráno, nohama stíráš   rosu na kolejích,\n            Dmi Esm  Emi  Dmi    C\n     nohama stíráš   rosu na kolejích."
+    },
+    {
+      "id": "song-52",
+      "num": 52,
+      "artist": "Wabi Daněk",
+      "title": "Zase bude líp",
+      "category": "Hlavní seznam",
+      "duplicate": false,
+      "content": "Nevadí\nWabi Daněk\n\n    A                 E\n1. Napůl jako hrou a napolovic vážně,\n             D               A E\n   čerstvou maturitou zmužnělý,\n     A                      E\n   chtěl jsi dobýt svět, a svět se tvářil vlažně\n           D              A E\n   na tvý bubnování nesmělý,\n     A                E\n   hlavu plnou věd a nadějí svý mámy,\n             G         D      A  E\n   zkoušky přijímací, potom pád,\n     A                     E\n   znalosti jsi měl, cos' neměl, byli známí,\n          D                 A \n   takže litujeme, za rok snad,\n   Hmi                          E             A\n   a tehdy poprvé jsi řekl: nevadí, zase bude líp.\n\n    A                 E\n2. Pomalu šel rok, a zase stejná škola,\n             D               A E\n   čekáš předvolání každej den,\n     A                      E\n   předvolání máš, a na něm: vlast tě volá,\n           D                  A E\n   takže za dva roky čert je vem,\n     A                E\n   dva roky vzal čert, a za nějakej týden\n             G         D        A  E\n   stojíš na radnici s holkou svou,\n     A                     E\n   bylo to s ní fajn, tys věřil, že to vyjde,\n          D                 A \n   kde tvý nebetyčný plány jsou,\n   Hmi                           E             A\n   a tehdy podruhé jsi řekl: nevadí, zase bude líp.\n\n    A                 E\n3. Neměli jste byt a vlastně ani prachy,\n             D                   A E\n   prej, že ve dvou se to táhne líp,\n     A                      E\n   jenže už jste tři, a máma s dvěma bráchy,\n             D                  A E\n   starej dvoupokoják - špatnej vtip,\n     A                      E\n   tak jste žili rok v tý supertěsný kleci,\n             G      D      A E\n   vzteky vysušení jako troud,\n     A                     E\n   potom jeden den si žena vzala věci,\n          D                 A \n   další připomínky řešil soud,\n   Hmi                           E             A\n   a tehdy potřetí jsi řekl: nevadí, zase bude líp.\n\n    A                 E\n4. Už jsi dlouho sám a věci, co se stanou,\n             D                A E\n   se tě nedotýkaj', byl jsi bit,\n     A                      E\n   všechno už jsi vzdal a postavil se stranou,\n             D                     A E\n   vzal sis dovolenou, chceš mít klid,\n     A                      E\n   osamělý dům u rychlíkové trati,\n          G         D     A  E\n   oči za záclonou zapranou,\n     A                     E\n   vlaky jedou dál a málokdy se vrátí,\n          D                 A \n   život nemá brzdu záchrannou,\n   Hmi                           E             A\n   tak řekni, sakra, to svý \"nevadí, zase bude líp\" ..."
+    },
+    {
+      "id": "song-53",
+      "num": 53,
+      "artist": "Poutníci",
+      "title": "Pojďme se napít",
+      "category": "Hlavní seznam",
+      "duplicate": false,
+      "content": "Pojďme se napít\nDruhá tráva\n\n            D      Hmi\n1. Nic není horší\n            Hmi\n   nic není horší\n       G      A     D    D\n   ani na tvý tváři stín\n            F#mi\n   nic není horší\n       G    F#mi   A   A\n   ani země bez květin\n            D\n   nic není horší\n            G\n   než když nemáš komu\n   F#mi           Hmi\n   říkat - tak už neplač\n         G         G\n   drahá dívko podívej\n           E  E\n   už vyzvání\n   Emi           Emi         Emi\n   zvon - zvon - zvon - zvon\n        A  A\n   svítání\n\n   A          D     D\nR: Pojďme se napít\n             G     G\n   pojďme se napít\n      D     Emi       G    D    D\n   ať nám mají z čeho slzy týct\n             D     D\n   pojďme se napít\n             G     G\n   pojďme se napít\n      D     Emi       G    D    D\n   ať nám mají z čeho slzy týct\n\n2. Nic není horší\n   nic není horší   ani na tvý tváři stín\n   nic není horší\n   ani země bez květin\n   nic není horší   než když nemáš komu\n   z tváře stírat mlhu\n   drahá dívko podívej\n   už vyzvání\n   zvon - zvon - zvon - zvon\n   klekání\nR:\n"
+    },
+    {
+      "id": "song-54",
+      "num": 54,
+      "artist": "Poutníci",
+      "title": "Panenka",
+      "category": "Hlavní seznam",
+      "duplicate": false,
+      "content": "Panenka\nPoutníci\n \n\n   C             F       C       F                     \n1. Co skrýváš za víčky a plameny svíčky,\n        C                            G\n   snad houf bílých holubic nebo jen žal,\n       F          C        F       C\n   tak odplul ten prvý den smáčený krví,\n   C                    G       C\n   ani pouťovou panenku nezanechal. \n\n\n     C      F       C      G  F    C     G\nRef: Otevři oči, ty uspěchaná dámo uplakaná,\n     F      C       F          C              G      C\n     otevři oči, ta hloupá noc končí a mír je mezi náma.\n\n\n   C             F      C       F\n2. Už si oblékni šaty i řetízek zlatý\n     C                         G\n   a umyj se, půjdeme na karneval,\n     F        C       F      C\n   a na bílou kůži ti napíšu tuší,\n   C                   G        C\n   že dámou jsi byla a zůstáváš dál.\n\n\n     C      F       C      G  F    C     G\nRef: Otevři oči, ty uspěchaná dámo uplakaná,\n     F      C       F          C              G      C\n     otevři oči, ta hloupá noc končí a mír je mezi náma."
+    },
+    {
+      "id": "song-55",
+      "num": 55,
+      "artist": "Hop trop",
+      "title": "Amazonka",
+      "category": "Hlavní seznam",
+      "duplicate": false,
+      "content": "Amazonka\nHop Trop\n\nCapo II\nIntro: G C/G G\n\n                    G    C/G G                           G    C/G G \n1. Byly krásný naše plány,            5. Zlatý kráse cingrlátek,\n                      Hmi7 Bmi7 Ami7                     Hmi7 Bmi7 Ami7\n   byla jsi můj celej svět,            jak sis časem myslela\n                        G    C/G G                           G    C/G G\n   čas je vzal a nechal rány,          vadil možná trampskej šátek,\n   Ami7                  D   Dsus4 D   Ami7                  D   Dsus4 D\n   starší jsme jen o pár let.          nosit dáls' ho nechtěla.\n\n                                                                    \n                    G    C/G G                             G   C/G G     \n2. Tenkrát byly děti malý,          R: Teď jsi víla z paneláku,\n                Hmi7 Bmi7 Ami7         E    E7           Ami7\n   ale život utíká,                    samá dečka, samej krám,\n                      G    C/G G                          G    C/G G                   \n   už na \"táto\" slyší jinej,           já si přál jen, abys byla\n   Ami7              D   Dsus4 D       Ami7               G   C/G G\n   i když si tak neříká.               pořád stejná, přísahám,\n                                       \n                  G     C/G G          Ami7                G\nR: Nebe modrý zrcadlí se               pořád stejná, přísa-hám.\n   E       E7            Ami7\n   v řece, která všechno ví,\n                      G    C/G G\n   stejnou barvu jako měly\n   Ami7           D   Dsus4 D\n   tvoje oči džínový.\n\n                         G  C/G G                              \n3. Kluci tenkrát, co tě znali,\n                           Hmi7 Bmi7 Ami7\n   všude, kde jsem s tebou byl,\n                  G  C/G G \n   \"Amazonka\" říkávali,\n   Ami7             D   Dsus4 D\n   a já hrdě přisvědčil.\n\n                        G   C/G G  \n4. Tvoje strachy, že ti mládí\n                 Hmi7 Bmi7 Ami7\n   pod rukama utíká\n                       G   C/G G  \n   vedly k tomu, že ti nikdo\n   Ami7           D   Dsus4 D\n   \"Amazonka\" neříká.\n  \nR: "
+    },
+    {
+      "id": "song-56",
+      "num": 56,
+      "artist": "Hop trop",
+      "title": "Bundy zelený",
+      "category": "Hlavní seznam",
+      "duplicate": false,
+      "content": "Nehrálo se o ceny\nHop Trop\n\n\n    Emi              Hmi.        \n1. Měli jsme bundy zelený,\n    C                   G\n   někomu občas lezly krkem,\n     Ami                   D\n   kdekdo si o nás myslel svý,\n    Ami                  D7\n   jako by nikdy nebyl klukem.\n\n    Emi              Hmi\n2. Vod lidí pohled kyselej\n    C                   G\n   a kam jet, to nám bylo volný,\n     Ami                   D\n   každej už hrozně dospělej,\n    Ami                  D7\n   i když to věkem bylo sporný.\n  \n       C\nR: Když na nádraží při pátku\n                               G\n   nám čekání se kdysi zdálo dlouhý,\n        C\n   víc než milión v prasátku\n                            G\n   bylo nabídnutí cigarety pouhý,\n        Ami\n   tam vo zábradlí vopřený, dvě kytary\n                    D\n   a syrovej sbor hlasů,\n        Ami\n   tam nehrálo se o ceny,\n                                D7\n   ale pro radost a ukrácení času.\n\n    Emi              Hmi\n4. Jméno si každej vysloužil\n    C                   G\n   a bral ho stejně jako pravý,\n     Ami                   D\n   vždyť na tom, jakej kdo z nás byl,\n    Ami                  D7\n   stálo, jak bude přiléhavý.\n\nR:\n\n    Emi                    Hmi\n5. Přesto, že každej jinam šel\n    C                   G\n   životem úspěchů i pádů,\n     Ami                   D\n   [: těžko by asi zapomněl\n   Ami                    D (G)\n   na partu dobrejch kamarádů. :]"
+    },
+    {
+      "id": "song-57",
+      "num": 57,
+      "artist": "Hop trop",
+      "title": "Bocman - škrábej",
+      "category": "Hlavní seznam",
+      "duplicate": false,
+      "content": "Škrábej\nHop Trop\n\n     Emi\n1. Plachty trojstěžníku k rozervání napnutý,\n     G\n   třináctej den je to s náma nějaký nahnutý,\n     D                                     Emi\n   smůlu táhnem za kormidlem s sebou po vlnách,\n   my lodníci jsme na tom nejhůř, vím to na tuty,\n    G\n   pískovcovou cihlu v ruce, záda vohnutý,\n    D                                       Emi\n   bocman vříská, nejradši bych po krku mu sáh'.\n\n         Emi                            C\nR: Hej, hej! Škrábej ty prkna, ať jsou bílý!\n         Emi                           C\n   Hej, hej! Škrábej, ty prkna musej' bejt!\n         Emi                           C\n   Hej, hej! Říkej si klidně každou chvíli:\n    Emi      D      Emi   D      Emi    D      Emi\n   nebudem spílat, ruce spínat, žalmy zpívat, hou!\n\n     Emi\n2. Bez vody jsme všichni skoro žízní leknutý,\n     G\n   nikomu z nás nevadí, že spíme vobutý,\n     D                                     Emi\n   stejně každej den jeden z nás končí na marách,\n   čert aby vzal bocmana a s ním i drhnutí,\n    G\n   ze kterýho máme teď ty záda vohnutý,\n    D                                       Emi\n   chcem bejt rovný, až do pekla překročíme práh.\n\nR:"
+    },
+    {
+      "id": "song-59",
+      "num": 58,
+      "artist": "Hop trop",
+      "title": "Říkal mi brácho",
+      "category": "Hlavní seznam",
+      "duplicate": false,
+      "content": "Říkal mi brácho\nHop Trop\n\n     G              C         Emi7\n1. Slunce rozpálilo střechy kodrcáku,\n     Hmi                     D\n   špinavej plech nám záda hřál,\n            G         C          Emi7\n   kolejí spojky počítaly kola vlaku,\n            D      A            D\n   jelo se dál, vagón to vodkejval.\n\n           G           C         Emi7\n2. V kapse jenom tupej zavírák a lžíci,\n     Hmi                     D\n   nic, vo co člověk by se bál,\n            G         C          Emi7\n   nikdy jsme nebyli vážení cestujícín\n            D      A            D\n   co znamenaj' pro dráhu kapitál.\n\n              Emi                      Hmi\nR: Říkal mi brácho, a já měl ho proto rád,\n            Dmi                     G\n   a naše jména byly zkrátka vedlejší,\n             Emi                           Hmi\n   oba jsme měli víc, než moh' by si kdo přát:\n             Dmi                     D\n   společný nebe, dny a cesty včerejší.\n\n           G           C         Emi7\n3. Až zas jeho vlasy větrem rozevlátý\n     Hmi                     D\n   poznám na dálku za tratí,\n            G         C          Emi7\n   přečtu si na zarostlý tváři rozesmátý,\n            D      A            D\n   že dobrej chlap se prostě neztratí.\n\n              Emi                      Hmi\nR: Říkal mi brácho, a já měl ho proto rád,\n            Dmi                     G\n   a naše jména byly zkrátka vedlejší,\n             Emi                           Hmi\n   oba jsme měli víc, než moh' by si kdo přát:\n             Dmi                     D\n   společný nebe, dny a cesty včerejší.\n\n                     Ami     D           G\n\n4.=3. + že dobrej chlap se prostě neztratí ...\n                                 Dmi  G7 C"
+    },
+    {
+      "id": "song-60",
+      "num": 59,
+      "artist": "Hop trop",
+      "title": "Tři kříže",
+      "category": "Hlavní seznam",
+      "duplicate": false,
+      "content": "Tři kříže\nHop Trop\n\n   Dm           C            Ami          \n1. Dávám sbohem břehům proklatejm,\n           Dm         C     Dm\n   který v spárech má ďábel sám.\n   Dm          C          Ami                 \n   Bílou přídí šalupa “My grave” míří\n   Dm       C     Dm\n   k útesům který znám.\n\n             F       C          Am       Dm       C     Dm\nRef: Jen tři kříže z bílýho kamení někdo do písku poskládal.\n          F           C             Am\n     Slzy v očích měl a v ruce znavený,\n           Dm       C          Dm\n     lodní deník co sám do něj psal.\n\n\n2. První kříž má pod sebou jen hřích,\n   samý pití a rvačky jen.\n   Chřestot nožů, při kterých přejde smích,\n   srdce kámen a jméno “Sten.”  \n\nRef: \n\n3. Já, Bob Green, mám tváře zjizvený,\n   štěkot psa zněl, když jsem se smál.\n   Druhej kříž mám a spím pod zemí,\n   že jsem falešný karty hrál.\n\nRef: \n\n4. Třetí kříž snad vyvolá jen vztek,\n   Katy Rodgers těm dvoum život vzal.\n   Svědomí měl, vedle nich si klek…\n\n     F                     C               Dm \nRec: Snad se chtěl modlit: vím, trestat je lidský,\n     C                           Dm                  Ami  Dm \n     ale odpouštět je božský, ať mi tedy Bůh odpustí.\n\n\n             F       C          Am          Dm       C     Dm\nRef: Jen tři kříže z bílýho kamení jsem jim do písku poskládal.\n          F           C             Am\n     Slzy v očích měl a v ruce znavený,\n           Dm         C               Dm    D\n     lodní deník..... a v něm co jsem psal."
+    },
+    {
+      "id": "song-61",
+      "num": 60,
+      "artist": "Hop trop",
+      "title": "Chvíle",
+      "category": "Hlavní seznam",
+      "duplicate": false,
+      "content": "Chvíle\nHop Trop\n\n   Emi                                  Hmi\n1. Mám rád ty chvíle, kdy noc už pomalu končí,\n   Ami                    Hmi          Emi\n   chvíle, co patřej' jen těm, co neusínaj'.                                                               \n   Emi                                      Hmi\n   Toulavejm bláznům, když právě s jarem se loučí\n     Ami               Hmi                Emi\n   a za dobrý slovo Ti srdce svý na dlani daj'.\n\n\n   Emi                                     Hmi\n2. Mám rád ty chvíle, kdy holkám ve vočích svítí, \n   Ami                   Hmi             Emi\n   slunce, když do korun stromů začlo se drát.\n   Emi                                      Hmi\n   Stejně jak v kapičkách rosy na pavoučích sítích,\n      Ami                 Hmi              Emi\n   to najednou chce se mi brečet a zároveň smát.\n\n\n             A             Emi            A                Emi\nRef: Ty rána s vůní borový smůly, měly by zůstat navždycky v nás.\n             C             Hmi              C     Hmi    Emi\n     Ty rána s vůní sekaný trávy a ohně, co právě pomalu zhas'.\n\n             \n     Emi, Hmi, Ami, Hmi, Emi\n\n\n   Emi                                     Hmi\n3. Mám rád ty chvíle, kdy kluci v duchu si říkaj',\n   Ami                 Hmi             Emi\n   jak je to nádherný, léto před sebou mít.\n   Emi                                     Hmi\n   Spolu si přejou, ať moc rychle dny neutíkaj'\n     Ami                  Hmi               Emi\n   a trápení jsou někde v dálce, a kolem je klid.\n\n\n   Emi                                  Hmi\n4. Mám rád ty chvíle, kdy noc už pomalu končí,\n   Ami                    Hmi         Emi\n   chvíle, co patřej' jen těm, co neusínaj'.                                                               \n   Emi                                      Hmi\n   Toulavejm bláznům, když právě s jarem se loučí\n     Ami               Hmi                Emi\n   a za dobrý slovo ti srdce svý na dlani daj'.\n\n\n             A             Emi            A                Emi\nRef: Ty rána s vůní borový smůly, měly by zůstat navždycky v nás.\n               C           Hmi              C     Hmi    Emi\n     Ty rána s vůní sekaný trávy a ohně, co právě pomalu zhas'."
+    },
+    {
+      "id": "song-62",
+      "num": 61,
+      "artist": "Tublatanka",
+      "title": "Loď ktorá sa plaví do neznáma",
+      "category": "Hlavní seznam",
+      "duplicate": false,
+      "content": "Loď do neznáma\nTublatanka\n\n   A            D           A     D   E\n1. Loď ktorá sa plaví do neznáma\n   A                 D         A   Hmi  E\n   stratí  svoj smer ak ju opustíš \n   A          D            A  E    F#mi\n   čaká preto že ju  práve ty nezradíš\n            E             F#mi\n   tak ešte chvíľu zostaň chvíľu zostaň\n   A      E          A\n   kým tu máš  priateľov\n       A            D           A     D   E\n2. Tú ľoď čo sa plaví do neznáma     \n   A          D         A   Hmi  E\n   kapitán už dávno opustil\n   A             D            A  E    F#mi\n   zachránia ju ľudia, ktorým nikdy neveril\n            E             F#mi\n   tak ešte chvíľu zostaň chvíľu zostaň\n    A      E          A\n   kým tu máš priateľov\n   D  A    Hmi       A\nR  Úúúú    priateľov máš\n   D  A    Hmi       A  \n   Úúúú    priateľov máš\n\n   Hmi                  A\n   Práve v tejto chvíli svet sa na nás díva\n   D                      E\n   stále  nám stále nám verí\n   Hmi                A\n   Všetko je už dávno vpísané vo hviezdach\n   D                        E   \n   naša loď sa k moru doplaví\n\n   B  Es  B  Gmi  B  Es  B   B  Es  B  D  E\nA          D           A     D   E\n3. Lodi ktorá pláva do neznáma\n    A          D         A   Hmi  E\n   rieka zablúdiť nedovolí\n   A                D            A  E    F#mi\n   každý deň z tej rieky piješ nádej a česť\n             E             F#mi\n   tak ešte chvíľu zostaň chvíľu zostaň\n    A      E          A\n   kým tu máš priateľov\n      Hmi                  A\n   Práve v tejto chvíli svet sa na nás díva\n   D                      E\n   stále  nám stále nám verí\n   Hmi                A\n   Všetko je už dávno vpísané vo hviezdach\n   D                        E   \n   naša loď sa k moru doplaví\n\n   D   A   Hmi       A\nR: Úúúú    priateľov máš\n   D  A    Hmi  A"
+    },
+    {
+      "id": "song-63",
+      "num": 62,
+      "artist": "Zelenáči",
+      "title": "Hučka",
+      "category": "Hlavní seznam",
+      "duplicate": false,
+      "content": "Hučka\nGreenhorns\n\n                                      \n        D\n1. Hučku svou na pozdrav smekám,\n          Emi\n   světla vlaků vidím plát,\n          A7\n   tak na svůj nárazník čekám,\n           G         D\n   už jsem tě měl akorát.\n     D          \n2. Zejtra ráno, až se vzbudíš,\n            Emi\n   zjistíš, že se slehla zem\n          A7\n   a tvůj miláček že pláchnul\n       G           D\n   půlnočním expresem.\n\n             D                         Emi\nR: [: Za chvíli už budu v dáli, za chvíli mi bude fajn,\n            A7                      G          D\n      o tvý lásce, která pálí, nebudu mít ani šajn. :]\n    D\n3. Nejdřív zní vlakovej zvonec,\n         Emi\n   pak píšťala, je mi hej,\n           A7\n   konečně vím, že je konec\n        G          D\n   naší lásky tutovej.\n      D\n4. Z kapsy tahám harmoniku,\n         Emi  \n   tuláckej song budu hrát,\n         A7\n   sedím si na nárazníku\n     G             D\n   a je mi tak akorát.\n\nR: (2x)"
+    },
+    {
+      "id": "song-64",
+      "num": 63,
+      "artist": "Zelenáči",
+      "title": "Rovnou",
+      "category": "Hlavní seznam",
+      "duplicate": false,
+      "content": "Rovnou\nGreenhorns\n\n     G                        G7\nR: Rovnou, jo, tady rovnou\n   C                   G\n   rovnou, jo, tady rovnou\n   C               G \n   prostě tě pic a nehledej mě víc,\n   G        D7    G\n   to ti říkám rovnou\n\n G                         G7\n1. Tak už jsem ti teda fouk'.       \n   C                   G\n   prsten si dej za klobouk,\n   C                G\n   nechci tě znát a neměl jsem tě rád,\n   G       D7     G\n   to ti říkám rovnou\n\n   G                        G7\nR: Rovnou, jo, tady rovnou\n   C                   G\n   rovnou, jo, tady rovnou\n   C               G\n   prostě tě pic a nehledej mě víc,\n   G        D7    G\n   to ti říkám rovnou\n\nInstrumental: sloka\n \n   G                       G7\n2. Z Kentucky do Tennessee \n   C                   G\n   přes hory a přes lesy,\n   C                 G\n   z potoků vodou já smejvám stopu svou,\n   G        D     G\n   to ti říkám rovnou\n\n   G                        G7\nR: Rovnou, jo, tady rovnou\n   C                   G\n   rovnou, jo, tady rovnou\n   C               G          \n   prostě tě pic a nehledej mě víc,\n           D      G\n   to ti říkám rovnou"
+    },
+    {
+      "id": "song-65",
+      "num": 64,
+      "artist": "Nedvědi",
+      "title": "Hráz",
+      "category": "Pod čarou",
+      "duplicate": false,
+      "content": "Hráz\nNedvědi\n\n    G                 Hmi                 Emi\n1. Stál tam na stráni dům, v něm židle a stůl,\n               G                   Ami\n   pár kůží a krb, co dřevo z něj voní,\n      D7\n   s jarem, když máj rozdá barvy svý,\n                                     G  D7\n   tu sosna krásná nad chajdou se skloní,\n      G                     Hmi                 Emi\n   a říčka, když stříbrným hávem se přikryje s ránem,\n                G               E\n   svý ahoj jí dáš a pak je tu den,\n    C                           Emi\n   zazní údolím kytara tvá, ta píseň ráno uvítá,\n           D7          G D7\n   svět s ním, svět s ním.\n\n2. Touláš se po lese, touláš a jenom tak bloumáš\n   a koruny stromů tě uvítaj' rosou,\n   víš, že času je dost, to znáš,\n   a možná potkáš někde dívku bosou,\n   po slůvkách, který se říkaj', po dnech něžných stisků\n   vás uvítá chajda a zas je tu den,\n   zazní údolím kytara tvá, ta píseň ráno uvítá,\n   svět s ním, svět s ním.\n\n3. Však náhle volání táhlé ti přeruší snění\n   a oznámí všem: je poslední den,\n   voda zaplaví údolí,\n   sosnu, chajdu, pohled zabolí,\n   ta hráz je potřebná všem, však zabíjí den,\n   co nosil tě v náručí romantickém,\n   zazní údolím bolest tvá, ta bolest ráno uvítá,\n   svět s ním, svět s ním ..."
+    },
+    {
+      "id": "song-66",
+      "num": 65,
+      "artist": "Nedvědi",
+      "title": "Noviny",
+      "category": "Pod čarou",
+      "duplicate": false,
+      "content": "Noviny\nJan Nedvěd\n\n    Ami                G\n1. Jak jsem šťastnej, jak se mám,\n       F              Emi         Ami\n   si někdy s chutí přečtu v novinách,\n                   G          F\n   tak za padesát halírů mám možnost,\n          Emi          Ami\n   abych na pravdu si sáh'.\n\n    Ami\nR: Žádný fámy, všechno jen akorát,\n     F\n   krásně, hezky, koho mám a nemám rád,\n    G                         Ami\n   touhy, přání lidí můžu tu číst,\n\n   nač mám myslet, všechno mi podají,\n    F\n   nač co říkat, vše za mě říkají,\n    G                                       Ami\n   jen co s mozkem, pořád chce se do toho plíst.\n\n\n2. A tak si někdy říkám,\n   na co tu svou hlavu vlastně mám,\n   vždyť na to jsou tu jiní,\n   co mi ukážou, v co věřit vlastně mám.\nR:"
+    },
+    {
+      "id": "song-67",
+      "num": 66,
+      "artist": "Nedvědi",
+      "title": "Střecha",
+      "category": "Pod čarou",
+      "duplicate": false,
+      "content": "Střecha\nNedvědi\n\n    G\n1. Do dřevěný střechy začal padat hustej déšť,\n         Ami                      G\n   ty vzbudila ses, asis' měla strach,\n   pohladil jsem vlásky a řek': lásko, tiše lež,\n           Ami                G\n   to jen Pán Bůh myje Zemi práh.\n          C               G\nR: Proto já, já, jsem tu já,\n         Ami            D7            G\n   abys mohla snít a v noci v klidu spát.\n\n2. Všechno beru za svý, ale chlap musí bejt chlap,\n   aby se holka žádná nemusela bát,\n   možná nepostaví dům a někdy trochu bude lhát,\n   ale když zavoláš, tak blízko musí stát.\nR:"
+    },
+    {
+      "id": "song-68",
+      "num": 67,
+      "artist": "Nedvědi",
+      "title": "Niagara",
+      "category": "Pod čarou",
+      "duplicate": false,
+      "content": "Niagára\ntáborové písně\n\n             D             A7\n1. Na břehu Niagary, stojí tulák starý,\n                             D\n   na svou první lásku vzpomíná.\n                            A7\n   Jak tam stáli spolu, dívali se dolů,\n                              D\n   až jim půlnoc spadla do klína.\n\n                  A7                     D\nR. Teskně hučí Niagara, teskně hučí do noci,\n          D7            G           D    A7  D\n   [:komu vášeň v srdci hárá, tomu není pomoci:]\n\n              D           A7\n2. Střemhlav do propasti padá proud,\n                            D\n    na něm vidím tebe děvče plout,\n            D7            G      D     A7  D\n    [:škoda že ten přelud krásný nelze obejmout:]\n\n          D                  A7\n3. Osud tvrdou pěstí, zničil lidské štěstí\n                            D\n   i ten nejkrásnější jara květ\n                     A7\n   i ten kvítek jara vzala Niagára\n                           D\n   a už nevrátí ho nikdy zpět.\n\nR."
+    },
+    {
+      "id": "song-69",
+      "num": 68,
+      "artist": "Nedvědi",
+      "title": "Vlajka",
+      "category": "Pod čarou",
+      "duplicate": false,
+      "content": "Vlajka\n\n   Dmi                            A\n1. Vše tone v snách a život kolem ztich',\n   A7                               Dmi\n   jen dole v tmách kol ohně slyšet smích,\n             D                  Gmi\n   tam srdce všem jen spokojeně zabuší,\n   Dmi                A7            D\n   z písniček známých vše jistě vytuší.\n\n\n   D      G       A7                   D\nR: Vlajka vzhůru letí k radosti svých dětí,\n   F#               G\n   hned se s mráčky snoubí,\n             D             A7\n   vlát bude zas, až mládí čas\n          D\n   opustí nás.\n\n\n\n   Dmi                              A\n2. Po létech sám až zabloudíš v ten kraj\n   A7                                 Dmi\n   a staneš tam, kde býval kdys' tvůj ráj,\n               D                       Gmi\n   vzpomeneš chvil těch, kterés' míval tolik rád,\n   Dmi            A7             D\n   tak jako kdysi ozvěnou slyšíš hrát.\n\n\n\n   D      G       A7                   D\nR: Vlajka vzhůru letí k radosti svých dětí,\n   F#               G\n   hned se s mráčky snoubí,\n             D             A7\n   vlát bude zas, až mládí čas\n          D\n   opustí nás."
+    }
+  ]
+}
