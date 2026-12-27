@@ -26,9 +26,6 @@
     .chord-line { color: #b45309; font-weight: 700; white-space: pre-wrap; }
     .dark .chord-line { color: #fbbf24; }
     .lyric-line { white-space: pre-wrap; }
-    .hl-voice { background: rgba(37, 99, 235, 0.22); border-radius: 0.2rem; padding: 0 0.15rem; }
-    .hl-unisono { background: rgba(22, 163, 74, 0.22); border-radius: 0.2rem; padding: 0 0.15rem; }
-    .no-colors .hl-voice, .no-colors .hl-unisono { background: transparent; }
     .fs-cols-2 { column-count: 2; column-gap: 2.5rem; }
     @media (max-width: 900px) { .fs-cols-2 { column-count: 1; } }
     .fs-block { break-inside: avoid; page-break-inside: avoid; margin-bottom: 1rem; }
@@ -41,7 +38,6 @@
   </style>
 </head>
 <body class="min-h-screen flex flex-col bg-paper text-stone-900 dark:bg-night dark:text-stone-100 transition-colors">
-  <!-- Horní lišta -->
   <header class="no-print sticky top-0 z-30 border-b border-stone-200 dark:border-stone-800 bg-paperCard/95 dark:bg-nightCard/95 backdrop-blur">
     <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
       <div class="flex items-center gap-3">
@@ -62,9 +58,7 @@
     </div>
   </header>
 
-  <!-- Hlavní obsah -->
   <main class="flex-1 max-w-7xl w-full mx-auto px-4 py-5 grid grid-cols-1 lg:grid-cols-12 gap-5">
-    <!-- Levý panel: Seznam / Playlist -->
     <aside class="no-print lg:col-span-4 bg-paperCard dark:bg-nightCard rounded-2xl border border-stone-200 dark:border-stone-800 p-4 flex flex-col gap-3">
       <div class="grid grid-cols-2 gap-2">
         <button id="tab-songs" type="button" class="py-2 px-3 rounded-xl text-sm font-semibold bg-forest text-white">Seznam písní</button>
@@ -88,7 +82,6 @@
       </div>
     </aside>
 
-    <!-- Pravý panel: Píseň -->
     <section class="lg:col-span-8 bg-paperCard dark:bg-nightCard rounded-2xl border border-stone-200 dark:border-stone-800 p-5 flex flex-col gap-4">
       <div class="no-print flex flex-wrap items-start justify-between gap-3 border-b border-stone-200 dark:border-stone-800 pb-4">
         <div>
@@ -110,7 +103,6 @@
         </div>
       </div>
 
-      <!-- Ovládací lišta zobrazení -->
       <div class="no-print flex flex-wrap items-center gap-3 text-sm">
         <div class="flex items-center gap-1">
           <span class="text-stone-500">Transpozice:</span>
@@ -126,10 +118,8 @@
         <button id="chords-toggle-btn" type="button" class="px-3 py-1 rounded-lg border border-stone-300 dark:border-stone-700">Akordy: ZAP</button>
       </div>
 
-      <!-- Zobrazení písně -->
       <div id="song-display" class="leading-relaxed"></div>
 
-      <!-- Soukromý panel úprav -->
       <div id="edit-panel" class="no-print hidden flex-col gap-3 border-t border-stone-200 dark:border-stone-800 pt-4">
         <label class="text-sm font-semibold" for="edit-textarea">Text a akordy písně</label>
         <textarea id="edit-textarea" rows="10" class="w-full p-3 rounded-xl border border-stone-300 dark:border-stone-700 bg-transparent font-mono text-sm"></textarea>
@@ -148,7 +138,6 @@
     </section>
   </main>
 
-  <!-- Fullscreen prezentační režim -->
   <div id="fullscreen-song-overlay" class="no-print fixed inset-0 z-50 hidden flex-col bg-night text-stone-100">
     <div class="flex flex-wrap items-center justify-between gap-2 px-4 py-3 border-b border-stone-800 bg-nightCard">
       <div class="flex items-center gap-2">
@@ -170,10 +159,6 @@
     <div id="fs-content" class="flex-1 overflow-y-auto p-6 md:p-10 fs-cols-2"></div>
   </div>
 
-  <!-- Oblast pro tisk celého playlistu -->
-  <div id="playlist-print-area" class="hidden"></div>
-
-  <!-- Toast notifikace -->
   <div id="toast" class="no-print fixed bottom-5 right-5 z-50 hidden px-4 py-2.5 rounded-xl bg-stone-900 text-white text-sm shadow-lg"></div>
 
   <script>
@@ -190,7 +175,7 @@
       activeTab: 'songs',
       search: '',
       playlist: [],
-      privateNotes: {}, // { [profile]: { [songId]: 'poznámka' } }
+      privateNotes: {},
       songs: [
         {
           id: 'plakat',
@@ -198,14 +183,7 @@
           title: 'Plakát',
           artist: 'Nedvědi',
           transpose: 0,
-          content: `C               G        Am
-1. Až tam k vám, kde spíš, kde po nocích stýská se ti snad,
-F              C         G
-   v paneláku pod plakátem srdce moje slyšet musí být,
-C               G            Am
-   hlavu dám si pod polštář a v tichu noci zapomenu,
-F              G          C
-   kde jsem včera s tebou stál a tolik tě chtěl mít.`
+          content: `C               G        Am\n1. Až tam k vám, kde spíš, kde po nocích stýská se ti snad,\nF              C         G\n   v paneláku pod plakátem srdce moje slyšet musí být,\nC               G            Am\n   hlavu dám si pod polštář a v tichu noci zapomenu,\nF              G          C\n   kde jsem včera s tebou stál a tolik tě chtěl mít.`
         },
         {
           id: 'jarni-tani',
@@ -213,12 +191,7 @@ F              G          C
           title: 'Jarní tání',
           artist: 'Slamkovci',
           transpose: 0,
-          content: `Am             F          C
-1. Pod sněhem už teče první potok do údolí,
-G              Am         E
-   kdo si počká na sluníčko, toho záda nebolí.
-Am             F          G          Am
-   Vezmi kytaru a pojď, ať to zní až k nebi.`
+          content: `Am             F          C\n1. Pod sněhem už teče první potok do údolí,\nG              Am         E\n   kdo si počká na sluníčko, toho záda nebolí.\nAm             F          G          Am\n   Vezmi kytaru a pojď, ať to zní až k nebi.`
         }
       ]
     };
@@ -239,9 +212,7 @@ Am             F          G          Am
     }
 
     function saveState() {
-      try {
-        localStorage.setItem(STORAGE_KEY, JSON.stringify(appState));
-      } catch (_) {}
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(appState)); } catch (_) {}
     }
 
     function bindEvent(id, eventName, handler) {
@@ -252,20 +223,11 @@ Am             F          G          Am
     }
 
     function escapeHTML(str = '') {
-      return String(str)
-        .replace(/&/g, '&amp;')
-        .replace(/</g, '&lt;')
-        .replace(/>/g, '&gt;')
-        .replace(/"/g, '&quot;');
+      return String(str).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
     }
 
     function normalizeSearch(str = '') {
-      return str
-        .normalize('NFD')
-        .replace(/[\u0300-\u036f]/g, '')
-        .replace(/[^a-zA-Z0-9\s]/g, ' ')
-        .toLowerCase()
-        .trim();
+      return str.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-zA-Z0-9\s]/g, ' ').toLowerCase().trim();
     }
 
     function showToast(msg) {
@@ -285,8 +247,7 @@ Am             F          G          Am
         if (note === 'Bb') note = 'B';
         const idx = NOTES.indexOf(note);
         if (idx === -1) return root + acc;
-        const nextIdx = (idx + delta + NOTES.length * 4) % NOTES.length;
-        return NOTES[nextIdx];
+        return NOTES[(idx + delta + NOTES.length * 4) % NOTES.length];
       });
     }
 
@@ -300,13 +261,9 @@ Am             F          G          Am
       const lines = (song.content || '').split(/\r?\n/);
       const blocks = [];
       let current = [];
-
       for (const line of lines) {
-        if (!line.trim()) {
-          if (current.length) { blocks.push(current); current = []; }
-        } else {
-          current.push(line);
-        }
+        if (!line.trim()) { if (current.length) { blocks.push(current); current = []; } }
+        else current.push(line);
       }
       if (current.length) blocks.push(current);
 
@@ -338,20 +295,14 @@ Am             F          G          Am
         return `<button type="button" data-profile="${escapeHTML(p)}" class="profile-btn ${compact ? 'px-2 py-1 text-xs' : 'px-3 py-1.5 text-xs'} rounded-lg font-semibold ${active ? 'bg-forest text-white' : 'bg-stone-100 dark:bg-stone-800 text-stone-700 dark:text-stone-300'}">${escapeHTML(p)}</button>`;
       }).join('');
       bar.querySelectorAll('.profile-btn').forEach(btn => {
-        btn.addEventListener('click', () => {
-          appState.profile = btn.dataset.profile;
-          saveState();
-          renderAll();
-        });
+        btn.addEventListener('click', () => { appState.profile = btn.dataset.profile; saveState(); renderAll(); });
       });
     }
 
     function getFilteredSongs() {
       const q = normalizeSearch(appState.search);
       if (!q) return appState.songs;
-      return appState.songs.filter(s =>
-        normalizeSearch(`${s.title} ${s.artist} ${s.num}`).includes(q)
-      );
+      return appState.songs.filter(s => normalizeSearch(`${s.title} ${s.artist} ${s.num}`).includes(q));
     }
 
     function renderSongList() {
@@ -366,18 +317,13 @@ Am             F          G          Am
             <span class="font-semibold">${escapeHTML(song.title)}</span>
             <span class="block text-xs text-stone-500">${escapeHTML(song.artist)}</span>
           </button>
-          <button type="button" data-pl-id="${escapeHTML(song.id)}" title="Přidat / odebrat z playlistu" class="pl-toggle px-2.5 py-1 rounded-lg text-xs font-bold ${inPl ? 'bg-emerald-600 text-white' : 'bg-stone-100 dark:bg-stone-800 text-stone-600 dark:text-stone-300'}">${inPl ? '✓' : '+'}</button>
+          <button type="button" data-pl-id="${escapeHTML(song.id)}" class="pl-toggle px-2.5 py-1 rounded-lg text-xs font-bold ${inPl ? 'bg-emerald-600 text-white' : 'bg-stone-100 dark:bg-stone-800 text-stone-600 dark:text-stone-300'}">${inPl ? '✓' : '+'}</button>
         </div>`;
       }).join('') || '<p class="text-sm text-stone-500">Žádná píseň neodpovídá hledání.</p>';
 
       list.querySelectorAll('.select-song').forEach(btn => {
-        btn.addEventListener('click', () => {
-          selectedSongId = btn.dataset.songId;
-          isEditing = false;
-          renderAll();
-        });
+        btn.addEventListener('click', () => { selectedSongId = btn.dataset.songId; isEditing = false; renderAll(); });
       });
-
       list.querySelectorAll('.pl-toggle').forEach(btn => {
         btn.addEventListener('click', () => togglePlaylistSong(btn.dataset.plId));
       });
@@ -386,10 +332,7 @@ Am             F          G          Am
     function renderPlaylist() {
       const list = document.getElementById('playlist-list');
       if (!list) return;
-      const items = appState.playlist
-        .map(id => appState.songs.find(s => s.id === id))
-        .filter(Boolean);
-
+      const items = appState.playlist.map(id => appState.songs.find(s => s.id === id)).filter(Boolean);
       list.innerHTML = items.map((song, idx) => `
         <div class="flex items-center justify-between gap-2 px-3 py-2 rounded-xl border border-stone-200 dark:border-stone-800 text-sm">
           <button type="button" data-song-id="${escapeHTML(song.id)}" class="pl-open flex-1 text-left">
@@ -399,27 +342,15 @@ Am             F          G          Am
         </div>
       `).join('') || '<p class="text-sm text-stone-500">Playlist je prázdný.</p>';
 
-      list.querySelectorAll('.pl-open').forEach(btn => {
-        btn.addEventListener('click', () => {
-          selectedSongId = btn.dataset.songId;
-          renderAll();
-        });
-      });
-      list.querySelectorAll('.pl-remove').forEach(btn => {
-        btn.addEventListener('click', () => togglePlaylistSong(btn.dataset.plId));
-      });
+      list.querySelectorAll('.pl-open').forEach(btn => btn.addEventListener('click', () => { selectedSongId = btn.dataset.songId; renderAll(); }));
+      list.querySelectorAll('.pl-remove').forEach(btn => btn.addEventListener('click', () => togglePlaylistSong(btn.dataset.plId)));
     }
 
     function togglePlaylistSong(songId) {
       if (!songId) return;
       const idx = appState.playlist.indexOf(songId);
-      if (idx >= 0) {
-        appState.playlist.splice(idx, 1);
-        showToast('Odebráno z playlistu.');
-      } else {
-        appState.playlist.push(songId);
-        showToast('Přidáno do playlistu.');
-      }
+      if (idx >= 0) { appState.playlist.splice(idx, 1); showToast('Odebráno z playlistu.'); }
+      else { appState.playlist.push(songId); showToast('Přidáno do playlistu.'); }
       saveState();
       renderSongList();
       renderPlaylist();
@@ -437,25 +368,14 @@ Am             F          G          Am
       document.getElementById('tr-val').textContent = (song.transpose || 0) > 0 ? `+${song.transpose}` : String(song.transpose || 0);
       document.getElementById('font-val').textContent = `${appState.fontSize}px`;
       document.getElementById('chords-toggle-btn').textContent = `Akordy: ${appState.showChords ? 'ZAP' : 'VYP'}`;
+      document.getElementById('toggle-playlist-btn').textContent = appState.playlist.includes(song.id) ? '✓ V playlistu' : '+ Playlist';
+      document.getElementById('song-display').innerHTML = renderSongHtml(song, appState.fontSize, false);
 
-      const inPl = appState.playlist.includes(song.id);
-      const plBtn = document.getElementById('toggle-playlist-btn');
-      plBtn.textContent = inPl ? '✓ V playlistu' : '+ Playlist';
-
-      const display = document.getElementById('song-display');
-      display.innerHTML = renderSongHtml(song, appState.fontSize, false);
-
-      // Soukromá poznámka profilu
       const notePreview = document.getElementById('private-note-preview');
       const note = appState.profile !== 'Společné' ? (appState.privateNotes?.[appState.profile]?.[song.id] || '') : '';
-      if (note) {
-        notePreview.classList.remove('hidden');
-        notePreview.textContent = `Poznámka (${appState.profile}): ${note}`;
-      } else {
-        notePreview.classList.add('hidden');
-      }
+      if (note) { notePreview.classList.remove('hidden'); notePreview.textContent = `Poznámka (${appState.profile}): ${note}`; }
+      else notePreview.classList.add('hidden');
 
-      // Panel úprav
       const editPanel = document.getElementById('edit-panel');
       editPanel.classList.toggle('hidden', !isEditing);
       editPanel.classList.toggle('flex', isEditing);
@@ -470,7 +390,6 @@ Am             F          G          Am
         }
       }
 
-      // Fullscreen obsah pokud je otevřený
       const fsOverlay = document.getElementById('fullscreen-song-overlay');
       if (!fsOverlay.classList.contains('hidden')) {
         document.getElementById('fs-title').textContent = `${song.title} – ${song.artist}`;
@@ -489,8 +408,7 @@ Am             F          G          Am
         : getFilteredSongs();
       if (!pool.length) return;
       const idx = pool.findIndex(s => s.id === selectedSongId);
-      const nextIdx = (idx + delta + pool.length) % pool.length;
-      selectedSongId = pool[nextIdx].id;
+      selectedSongId = pool[(idx + delta + pool.length) % pool.length].id;
       isEditing = false;
       renderAll();
     }
@@ -516,22 +434,12 @@ Am             F          G          Am
         const blob = new Blob([docHtml], { type: 'text/html;charset=utf-8' });
         const url = URL.createObjectURL(blob);
         const win = window.open(url, '_blank', 'noopener,noreferrer');
-        if (win) {
-          showToast('Otevřel jsem tiskový náhled v novém okně.');
-          setTimeout(() => URL.revokeObjectURL(url), 15000);
-          return;
-        }
+        if (win) { showToast('Otevřel jsem tiskový náhled.'); setTimeout(() => URL.revokeObjectURL(url), 15000); return; }
         const a = document.createElement('a');
-        a.href = url;
-        a.download = filename;
-        document.body.appendChild(a);
-        a.click();
-        a.remove();
+        a.href = url; a.download = filename; document.body.appendChild(a); a.click(); a.remove();
         setTimeout(() => URL.revokeObjectURL(url), 2000);
-        showToast('Stáhl jsem HTML soubor pro uložení do PDF.');
-      } catch (_) {
-        showToast('Tisk se nepodařilo spustit.');
-      }
+        showToast('Stáhl jsem HTML pro uložení do PDF.');
+      } catch (_) { showToast('Tisk se nepodařilo spustit.'); }
     }
 
     function renderAll() {
@@ -543,10 +451,27 @@ Am             F          G          Am
       renderActiveSong();
     }
 
-    // Události
+    async function loadExternalSongs() {
+      try {
+        const res = await fetch('./songs.json', { cache: 'no-store' });
+        if (!res.ok) return;
+        const data = await res.json();
+        const incoming = Array.isArray(data) ? data : data?.songs;
+        if (!Array.isArray(incoming) || !incoming.length) return;
+
+        const byId = new Map(appState.songs.map(s => [s.id, s]));
+        for (const s of incoming) {
+          if (s && s.id && s.title) byId.set(s.id, { transpose: 0, ...byId.get(s.id), ...s });
+        }
+        appState.songs = Array.from(byId.values());
+        if (!selectedSongId) selectedSongId = appState.songs[0]?.id || null;
+        renderAll();
+        showToast(`Načteno ${incoming.length} písní ze songs.json.`);
+      } catch (_) {}
+    }
+
     bindEvent('theme-toggle-btn', 'click', () => { appState.dark = !appState.dark; saveState(); applyTheme(); });
     bindEvent('fs-theme-btn', 'click', () => { appState.dark = !appState.dark; saveState(); applyTheme(); });
-
     bindEvent('tab-songs', 'click', () => {
       appState.activeTab = 'songs';
       document.getElementById('songs-panel').classList.remove('hidden');
@@ -554,7 +479,6 @@ Am             F          G          Am
       document.getElementById('tab-songs').className = 'py-2 px-3 rounded-xl text-sm font-semibold bg-forest text-white';
       document.getElementById('tab-playlist').className = 'py-2 px-3 rounded-xl text-sm font-semibold bg-stone-100 dark:bg-stone-800';
     });
-
     bindEvent('tab-playlist', 'click', () => {
       appState.activeTab = 'playlist';
       document.getElementById('playlist-panel').classList.remove('hidden');
@@ -563,12 +487,10 @@ Am             F          G          Am
       document.getElementById('tab-playlist').className = 'py-2 px-3 rounded-xl text-sm font-semibold bg-forest text-white';
       document.getElementById('tab-songs').className = 'py-2 px-3 rounded-xl text-sm font-semibold bg-stone-100 dark:bg-stone-800';
     });
-
     bindEvent('search-input', 'input', (e) => { appState.search = e.target.value; renderSongList(); });
     bindEvent('clear-playlist-btn', 'click', () => { appState.playlist = []; saveState(); renderPlaylist(); renderSongList(); renderActiveSong(); });
     bindEvent('toggle-playlist-btn', 'click', () => togglePlaylistSong(selectedSongId));
     bindEvent('toggle-edit-btn', 'click', () => { isEditing = !isEditing; renderActiveSong(); });
-
     bindEvent('save-edit-btn', 'click', () => {
       const song = appState.songs.find(s => s.id === selectedSongId);
       if (!song) return;
@@ -577,23 +499,17 @@ Am             F          G          Am
         appState.privateNotes[appState.profile] = appState.privateNotes[appState.profile] || {};
         appState.privateNotes[appState.profile][song.id] = document.getElementById('private-note-input').value.trim();
       }
-      saveState();
-      isEditing = false;
-      renderActiveSong();
-      showToast('Uloženo.');
+      saveState(); isEditing = false; renderActiveSong(); showToast('Uloženo.');
     });
-
     bindEvent('tr-down', 'click', () => { const s = appState.songs.find(x => x.id === selectedSongId); if (s) { s.transpose = (s.transpose || 0) - 1; saveState(); renderActiveSong(); } });
     bindEvent('tr-up', 'click', () => { const s = appState.songs.find(x => x.id === selectedSongId); if (s) { s.transpose = (s.transpose || 0) + 1; saveState(); renderActiveSong(); } });
     bindEvent('font-down', 'click', () => { appState.fontSize = Math.max(13, appState.fontSize - 2); saveState(); renderActiveSong(); });
     bindEvent('font-up', 'click', () => { appState.fontSize = Math.min(36, appState.fontSize + 2); saveState(); renderActiveSong(); });
     bindEvent('chords-toggle-btn', 'click', () => { appState.showChords = !appState.showChords; saveState(); renderActiveSong(); });
-
     bindEvent('prev-song-btn', 'click', () => stepSong(-1));
     bindEvent('next-song-btn', 'click', () => stepSong(1));
     bindEvent('fs-prev-btn', 'click', () => stepSong(-1));
     bindEvent('fs-next-btn', 'click', () => stepSong(1));
-
     bindEvent('song-fullscreen-btn', 'click', () => {
       document.getElementById('fullscreen-song-overlay').classList.remove('hidden');
       document.getElementById('fullscreen-song-overlay').classList.add('flex');
@@ -607,13 +523,11 @@ Am             F          G          Am
     bindEvent('fs-font-up', 'click', () => { appState.fsFontSize = Math.min(54, appState.fsFontSize + 2); saveState(); renderActiveSong(); });
     bindEvent('fs-cols-btn', 'click', () => { appState.fsTwoCols = !appState.fsTwoCols; saveState(); renderActiveSong(); });
     bindEvent('fs-chords-btn', 'click', () => { appState.showChords = !appState.showChords; saveState(); renderActiveSong(); });
-
     bindEvent('print-btn', 'click', () => {
       const song = appState.songs.find(s => s.id === selectedSongId);
       if (!song) return;
       openPrintWindow(`${song.title} – ${song.artist}`, 'slamkovci-pisen.html', `<h2 style="margin:0 0 8px">${escapeHTML(song.title)}</h2><p style="margin:0 0 14px;color:#555">${escapeHTML(song.artist)}</p>${renderSongHtml(song, 16, false)}`);
     });
-
     bindEvent('print-playlist-btn', 'click', () => {
       const songs = appState.playlist.map(id => appState.songs.find(s => s.id === id)).filter(Boolean);
       if (!songs.length) { showToast('Playlist je prázdný.'); return; }
@@ -626,21 +540,18 @@ Am             F          G          Am
       `).join('');
       openPrintWindow(`Playlist (${songs.length} písní)`, 'slamkovci-playlist.html', html);
     });
-
     document.addEventListener('keydown', (e) => {
       const tag = document.activeElement?.tagName;
       if (tag === 'INPUT' || tag === 'TEXTAREA') return;
       if (e.key === 'Escape') {
         document.getElementById('fullscreen-song-overlay')?.classList.add('hidden');
         document.getElementById('fullscreen-song-overlay')?.classList.remove('flex');
-      } else if (e.key === 'ArrowLeft') {
-        stepSong(-1);
-      } else if (e.key === 'ArrowRight') {
-        stepSong(1);
-      }
+      } else if (e.key === 'ArrowLeft') stepSong(-1);
+      else if (e.key === 'ArrowRight') stepSong(1);
     });
 
     renderAll();
+    loadExternalSongs();
   </script>
 </body>
 </html>
